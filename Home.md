@@ -326,3 +326,11 @@ Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, fo
 This means that there are two rows inside the third row of the table that we can select conditions for. Note the default RowSet and select this as the RowSet for the Empty Variable. 
 
 The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop down. This means that the default will be that ‘Continues on Next Page’ will not display as it is empty. There should also be an 'Empty' variable, click this drop down and select 'Overflow'. This means that if there is an overflow it will display ‘Continues on Next Page’.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SelectByCondition.png">
+
+Let's discuss what we've just done. 
+
+1) The default RowSet will be what we typed into the row i.e. ‘Continues on Next Page’. We want the our conditional to have this RowSet so we selected it for the new conditional. 
+2) 
+
