@@ -233,9 +233,11 @@ Our table will have; 5 columns, 1 header row, 1 body row, 2 footer rows and repe
 
 It is good practice to find the flow area you created and give it a descriptive name e.g. ‘CallsTable’. If you expand the table you will see all the RowSets inside of the table.
 You will note the rowsets have different types in brackets after the RowSet number.
-Single row - this is the most basic type of RowSet. It means that inside the RowSet there will only be the - in this case - five cells that we have created.
-Multiple rows - this means there will be single rows stored inside this Rowset. This RowSet can display any of the single RowSets inside of it.
-Repeated - this means there is a variable this RowSet will repeat by.
+
+* Single row - this is the most basic type of RowSet. It means that inside the RowSet there will only be the - in this case - five cells that we have created.
+* Multiple rows - this means there will be single rows stored inside this Rowset. This RowSet can display any of the single RowSets inside of it.
+* Repeated - this means there is a variable this RowSet will repeat by.
+
 It can be quite difficult to view which object corresponds to the selected object in the flow area. I suggest you go select view at the top of the screen click ‘Highlight Selected Object’. If you expand the table in the layout tree you will see that the ‘RowSet (header/footer)’. Expand this and any RowSet you select will correspond to the rowset highlighted on the page.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Highlight.png">
