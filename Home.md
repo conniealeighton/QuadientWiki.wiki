@@ -151,7 +151,7 @@ If we have several flow areas using, for example, the grey we created, and our c
 
 Now let’s add the logo you will see in the top left of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will see this logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%">
 
 ### Sender’s Address
 
@@ -165,7 +165,7 @@ Let’s create a new flow area (refer to page 9 if you have forgotten how to do 
 You can now paste the Clients address into this flow area. There are two different ways you can edit the font. The font should be Arial Bold 10.
 
 1. You can edit the font using the dropdown in the top left of the page by highlighting the text and choosing the correct font style.
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
 
 2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose ‘Font Name’ as ‘Arial’, ‘Subfamily’ as ‘Bold’ and ‘Font size’ as ‘10’. 
  Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
@@ -197,7 +197,7 @@ State Zip
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditComplete.png" width="60%" height="60%">
 
 Now if you press F6, this will show a proof of all the letters we will create. You can use the arrow buttons to go through the different pages.
-![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png)
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png" width="60%" >
 But this still isn’t quite right, the font should be Arial Bold 10 for the text in bold and Arial 10 regular for the text that isn’t boldened - for a reminder of how to make text bold go to the 'Sender's Address' chapter.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditBold.png" width="60%" height="60%">
@@ -205,7 +205,7 @@ But this still isn’t quite right, the font should be Arial Bold 10 for the tex
 But we still need a margin, you will see on the BillingInformation PDF the address text is more central. Let’s go back to our AddressBorder in the BorderStyles of the layout tree. 
 In the AddressBorder layout properties select the margin tab. Set the left margin to 15mm and the top margin as 6mm. 
 
-![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png)
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png" width="60%">
 
 ### Header
 We will begin creating the page displaying the bill for the calls (rather than the internet). Create a header for the calls in arial bold 16, use the PDF for reference for the placement of this header. 
