@@ -237,7 +237,7 @@ This will display a window with options for the table.
 * There will be 2 footers. The first will read ‘Continues on the Next Page’, this will only display when the page overflows onto a second page. The second footer will display the calls total price, this will only appear as the last row displayed.
 * The body will repeat by the ‘Call’ variable. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="20%" height="20%">
 
 
 The first line of the table needs the following headings in the columns respectively: ‘Number’, ‘Date’, ‘Call Time Beginning’, ‘Units’, ‘Price(USD)’.
