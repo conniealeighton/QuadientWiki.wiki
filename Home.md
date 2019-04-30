@@ -251,8 +251,9 @@ In your Layout Tree select ‘RowSet (header/footer)’ and look at the Layout P
 
 You will remember when we created the table it was created with two footers. This is why the footer Rowset (in my case RowSet 5) in the Layout Tree has multiple rows, because it is storing both of the footers we created. 
 However as we only added 1 header the RowSet won't need to store multiple headers. This is why when you look at the header it is a single row, rather than multiple rows.
-<SHOW LAYOUT TREE WITH ROWSETS>
+
 Now we need to add headings to our header;  ‘Number’, ‘Date’, ‘Call Time Beginning’, ‘Units’, ‘Price(USD)’. You can see these in the BillingInformation PDF.
+
 The variables need to be added to the body. In the Layout Tree go into Data -> Value -> Call -> Value. In the ‘Value’ folder you will see all the corresponding variables for each heading. Drag each variable in the value folder below its respective heading.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png" width="60%" height="60%">
