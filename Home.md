@@ -178,9 +178,46 @@ You must also try and space the text as shown in the BillingInformation PDF, one
 
 ### Variables
 
-Remember the data we painstakingly organised earlier? Let’s use that data to print sendee’s addresses. This will vary from letter so we cannot individually type in the addesses, so let’s get the data. 
+Remember the data we painstakingly organised earlier? Let’s use that data to print sendee’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
 
-Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this dropdown (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
+Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this drop down (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png" width="60%" height="60%">
 
+The order of the address should be as follows, regular text will be in bold: 
 
+Name
+AddressLine1
+AddressLine2
+State Zip
+
+**Phone number:** PhoneNumber
+**Billing period:** BillingPeriod
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditComplete.png" width="60%" height="60%">
+
+Now if you press F6, this will show a proof of all the letters we will create. You can use the arrow buttons to go through the different pages.
+![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png)
+But this still isn’t quite right, the font should be Arial Bold 10 for the text in bold and Arial 10 regular for the text that isn’t boldened - for a reminder of how to make text bold go to the 'Sender's Address' chapter.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditBold.png" width="60%" height="60%">
+
+But we still need a margin, you will see on the BillingInformation PDF the address text is more central. Let’s go back to our AddressBorder in the BorderStyles of the layout tree. 
+In the AddressBorder layout properties select the margin tab. Set the left margin to 15mm and the top margin as 6mm. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png" width="60%" height="60%">
+
+### Header
+We will begin creating the page displaying the bill for the calls (rather than the internet). Create a header for the calls in arial bold 16, use the PDF for reference for the placement of this header. 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsHeader.png" width="60%" height="60%">
+
+### Page Number
+
+On the bottom of each page on the PDF is a page number. To create the page number create a flow area on the bottom of the page. For the correct page counter variables go into Data and then System Variables. You will see the variable ‘Page Counter’ which displays the page number. You will also see the variable ‘PagesPerRecord’ this displays how many pages on each record.  Into your new flow area drag Page Counter then write ‘of’ and then drag ‘PagesPerRecord’. It should look like this: 
+![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageNumber.png)
+
+### Table Basics
+
+If you are familiar with tables in Inspire Designer skip this chapter and go ahead to Calls Table. If you are not familiar we will review some fundamentals in this chapter to enable you to fly through creating the table for this letter.
+
+### Calls Table
