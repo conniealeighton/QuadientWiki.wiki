@@ -220,6 +220,39 @@ On the bottom of each page on the PDF is a page number. To create the page numbe
 
 If you are familiar with tables in Inspire Designer skip this chapter and go ahead to Calls Table. If you are not familiar we will review some fundamentals in this chapter to enable you to fly through creating the table for this letter.
 
+This chapter will go over the basics of tables. If you are comfortable with tables go straight to the ‘Calls Table’ chapter to move on to implementing the table in our document.
+
+Create a flow area, double click your flow area and select ‘Insert Table’. This will bring up a window to create your table. 
+You must select:
+Number of columns - rows across
+Header rows - these appear as the first row(s) of your table
+Body rows - these are the rows in the middle of the table. You would usually select the body for data that repeats.
+Footer rows - these appear as the final row(s) of your table
+Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable 
+Variable - This is the variable the data will repeat over. If we were repeating by the ‘Call’ data we inputted earlier every row would print data from each individual call record inside the data.
+
+I am going to create a table in a new workflow to demonstrate the basic features of tables using the data we created earlier. Feel free to follow along or just to read this demo.
+
+My table will have; 5 columns, 1 header row, 1 body row, 2 footer rows and repeat by the ‘Call’ variable.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="20%" height="20%">
+
+It can be quite difficult to view which object corresponds to the selected object in the flow area. I suggest you go select view at the top of the screen click ‘Highlight Selected Object’.
+If you expand the table in the layout tree you will see that the ‘RowSet (header/footer)’. Expand this and any RowSet you select will correspond to the rowset highlighted on the page.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Highlight.png">
+
+
+You will note the rowsets have different types in brackets after the RowSet number. 
+* Single row - this is the most basic type of RowSet. It means that inside the RowSet there will only be the - in this case - five cells that we have created.
+* Multiple rows - this means there will be single rows stored inside this Rowset. This RowSet can display any of the single RowSets inside of it.
+* Repeated - this means there is a variable this RowSet will repeat by.
+
+In your Layout Tree select ‘RowSet (header/footer)’ and look at the Layout Properties
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableComplete.png" width="60%" height="60%">
+
+
 ### Calls Table
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableComplete.png" width="60%" height="60%">
