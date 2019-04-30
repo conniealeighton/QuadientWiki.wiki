@@ -218,7 +218,11 @@ Firstly create a flow area, it needs to be wide enough for all the headings. In 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png">
 
-This will bring up a window to create your table. You must select: 
+This will bring up a window to create your table. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="20%" height="20%">
+
+You must select: 
 1. Number of columns - rows across 
 2. Header rows - these appear as the first row(s) of your table 
 3. Body rows - these are the rows in the middle (body) of the table. 
@@ -226,8 +230,6 @@ This will bring up a window to create your table. You must select:
 5. Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable Variable - This is the variable the data will repeat over. If we were repeating by the ‘Call’ data we inputted earlier every row would print data from each individual call record inside the data.
 
 Our table will have; 5 columns, 1 header row, 1 body row, 2 footer rows and repeat by the ‘Call’ variable.
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="20%" height="20%">
 
 It is good practice to find the flow area you created and give it a descriptive name e.g. ‘CallsTable’. If you expand the table you will see all the RowSets inside of the table.
 You will note the rowsets have different types in brackets after the RowSet number.
