@@ -254,7 +254,12 @@ However as we only added 1 header the RowSet won't need to store multiple header
 
 Now we need to add headings to our header;  ‘Number’, ‘Date’, ‘Call Time Beginning’, ‘Units’, ‘Price(USD)’. You can see these in the BillingInformation PDF.
 
-The variables need to be added to the body. In the Layout Tree go into Data -> Value -> Call -> Value. In the ‘Value’ folder you will see all the corresponding variables for each heading. Drag each variable in the value folder below its respective heading.
+The variables need to be added to the body. In the Layout Tree go into Data -> ID -> Value -> Call -> Value. In the ‘Value’ folder you will see all the corresponding variables for each heading. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallVariables.png" width="60%" height="60%">
+
+
+Drag each variable in the value folder below its respective heading.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png" width="60%" height="60%">
 
