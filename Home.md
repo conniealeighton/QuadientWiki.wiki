@@ -265,7 +265,8 @@ Calls Total Price”
 
 Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganised. Perhaps we should rename the flow areas so we can better navigate the document.  
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Naming.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Naming.png" width="60%" height="60%">
+
 
 **Remember highlight an object and press F2 to rename it**
 
@@ -282,7 +283,8 @@ You can copy and paste the page count at the bottom of the first page onto the C
 Finally create a large flow area for the continuation of the table from Calls1. 
 Now we need to learn about the flow order tool. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowOrderTool.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowOrderTool.png" width="60%" height="60%">
+
 
 This tool allows you continue an area flow. Select this tool and click the table on Calls1, then double click ‘CallsOverflow’ and click on the flow area you want the table to continue on. It should look like this:
 
