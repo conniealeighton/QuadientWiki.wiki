@@ -222,7 +222,7 @@ If you are familiar with tables in Inspire Designer skip this chapter and go ahe
 
 ### Calls Table
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableComplete.png" width="20% height "20%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableComplete.png" width="60%" height="60%">
 
 Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. It will need to have a height large enough to hold 5 rows, at least 56mm.
 Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
