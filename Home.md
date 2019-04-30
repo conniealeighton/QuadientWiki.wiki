@@ -115,3 +115,13 @@ G: 230
 B: 230
 
 **Note: if you're ever struggling to find something in the layout tree, press F3 to bring up a search bar**
+
+You have now created a fill style with the correct shade of grey. Now you can create a border for the address flow, and fill it with our newly created color. It is recommended you always name everything in your layout tree an easily recognisable name. To rename an object press ‘F2’ and type in what you would like to rename your object, for example ‘grey’. 
+
+### Address BorderStyle
+
+A border style can be used to specify: 
+
+* Borders that employ line styles and fill styles and whose corners can be designed individually.
+* Fill styles for backgrounds and shadow effects.
+* Margins and offsets to control the placement of border styles
