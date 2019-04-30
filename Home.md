@@ -216,18 +216,19 @@ On the bottom of each page on the PDF is a page number. To create the page numbe
 
 Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. The table needs to span most of the page as it does in the PDF, I would recommend about 80mm. Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
 
-<INSERT IMAGE> 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png">
 
 This will bring up a window to create your table. You must select: 
-Number of columns - rows across 
-Header rows - these appear as the first row(s) of your table 
-Body rows - these are the rows in the middle (body) of the table. 
-Footer rows - these appear as the final row(s) of your table 
-Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable Variable - This is the variable the data will repeat over. If we were repeating by the ‘Call’ data we inputted earlier every row would print data from each individual call record inside the data.
+1. Number of columns - rows across 
+2. Header rows - these appear as the first row(s) of your table 
+3. Body rows - these are the rows in the middle (body) of the table. 
+4. Footer rows - these appear as the final row(s) of your table 
+5. Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable Variable - This is the variable the data will repeat over. If we were repeating by the ‘Call’ data we inputted earlier every row would print data from each individual call record inside the data.
 
 Our table will have; 5 columns, 1 header row, 1 body row, 2 footer rows and repeat by the ‘Call’ variable.
 
-<TABLE OPTIONS IMAGE>
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="20%" height="20%">
+
 It is good practice to find the flow area you created and give it a descriptive name e.g. ‘CallsTable’. If you expand the table you will see all the RowSets inside of the table.
 You will note the rowsets have different types in brackets after the RowSet number.
 Single row - this is the most basic type of RowSet. It means that inside the RowSet there will only be the - in this case - five cells that we have created.
@@ -235,11 +236,11 @@ Multiple rows - this means there will be single rows stored inside this Rowset. 
 Repeated - this means there is a variable this RowSet will repeat by.
 It can be quite difficult to view which object corresponds to the selected object in the flow area. I suggest you go select view at the top of the screen click ‘Highlight Selected Object’. If you expand the table in the layout tree you will see that the ‘RowSet (header/footer)’. Expand this and any RowSet you select will correspond to the rowset highlighted on the page.
 
-<HIGHLIGHT IMAGE>
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Highlight.png">
 
 In your Layout Tree select ‘RowSet (header/footer)’ and look at the Layout Properties. We can see that the header, footer and the body all have their own RowSet.
  
-<HEADER AND FOOTER IMAGE>
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/HeaderAndFooter.png">
 
 You will remember when we created the table it was created with two footers. This is why the footer Rowset (in my case RowSet 5) in the Layout Tree has multiple rows, because it is storing both of the footers we created. 
 However as we only added 1 header the RowSet won't need to store multiple headers. This is why when you look at the header it is a single row, rather than multiple rows.
