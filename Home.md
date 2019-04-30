@@ -307,13 +307,14 @@ On your new CallsOverflow page create a flow area for the ‘Calls (Continued)�
 You can copy and paste the page count at the bottom of the first page onto the CallsOverflow page if you don’t want to recreate it.
 
 Finally create a large flow area for the continuation of the table from Calls1. 
+
 Now we need to learn about the flow order tool. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowOrderTool.png" width="20%" height="20%">
 
 
-This tool allows you continue an area flow. Select this tool and click the table on Calls1, then double click ‘CallsOverflow’ and click on the flow area you want the table to continue on. It should look like this:
+This tool allows you continue an area flow. Select this tool and click the table on Calls1, then go onto the‘CallsOverflow’ page and click on the flow area you want the table to continue on. It should look like this:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverFlow.png">
 
-‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
+On the third row of the table‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
