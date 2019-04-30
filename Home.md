@@ -300,7 +300,7 @@ Right click ‘Pages’ in the layout tree and select ‘Add New Page’. This n
 
 The CallsOverflow page is much more simple. Looking at the PDF of the call overflow page you will see it needs a heading ‘Calls (Continued)’, the continuation of the table and the page count. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsContinued.png.png" width="20%" height="20%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsContinued.png" width="60%" height="60%">
 
 
 Create a flow area for the ‘Calls (Continued)’ heading, this must be Arial Bold 16.
