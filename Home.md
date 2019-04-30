@@ -125,3 +125,62 @@ A border style can be used to specify:
 * Borders that employ line styles and fill styles and whose corners can be designed individually.
 * Fill styles for backgrounds and shadow effects.
 * Margins and offsets to control the placement of border styles
+
+Our address flow, as shown on the PDF will need a grey fill style and rounded corners. 
+
+To create a border in the Layout Tree right click on ‘BorderStyles’ and select ‘Insert Border Style’. You can rename this object, it will be used as a border for the address flow, so something similar to ‘AddressBorder’ would be a good fit for the name.
+
+Now we need to give our flow area this border style we are creating. Select the flow area for the address and go onto the ‘Border’ tab. Under the ‘Border Style’ drop down select the border style you just created. And as we want our border to fill the whole flow area, under the ‘Type’ drop down select ‘Full area’.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressBorder.png" width="60%" height="60%">
+
+On our newly created ‘AddressBorder’ we need to add the grey we just created to the border. Click the AddressBorder object open its layout properties and select the ‘Shading’ tab. In the tab, on the ‘Fill’ dropdown select the grey you just created. This means any flow area with the border style we are editing will be filled with the colour we just selected.  
+
+Your page layout should now look like this: 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SharpCorners.png" width="60%" height="60%">
+
+However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our ‘AddressBorder’ border style. In it’s layout properties select the ‘Lines/Corners’ tab under the ‘Corner’ dropdown select round. You may note this will round the corners of the flow area, but they look too round! Reduce the  ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SoftCorners.png" width="60%" height="60%">
+
+It can feel somewhat arduous creating a fill style in order to create a border style for a flow area! The reason we create all the individual elements of the objects separately is because this process means it is easier to make large changes to many different objects without needing to edit each object individually.
+If we have several flow areas using, for example, the grey we created, and our client decided they now wanted it blue, we could simply change the individual FillStyle each BorderStyle uses and it will change many different flow areas in one. Imagine you have a massive client with hundreds of different documents and they want to make one sweeping change to a colour, this is when it is important to develop each element individually. 
+
+### Logo
+
+Now let’s add the logo you will see in the top left of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will see this logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%" height="60%">
+
+### Sender’s Address
+
+You will see from the BillingInformation PDF the sender’s address is:
+
+E Company Los Angeles 
+1500 Sliver Valley Av. CA 41741
+
+Let’s create a new flow area (refer to page 9 if you have forgotten how to do this). This flow area will contain the sender’s address, so you can refer to the PDF to see where this should be.
+
+You can now paste the Clients address into this flow area. There are two different ways you can edit the font. The font should be Arial Bold 10.
+
+1. You can edit the font using the dropdown in the top left of the page by highlighting the text and choosing the correct font style.
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%" height="60%">
+
+2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose ‘Font Name’ as ‘Arial’, ‘Subfamily’ as ‘Bold’ and ‘Font size’ as ‘10’. 
+ Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
+Highlight the text you want to change and use the dropdown on the top of the page and select this font as shown below:
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ChangeTextStyles.png" width="60%" height="60%">
+
+The second option is more time consuming, but is recommended as better practice. 
+
+You must also try and space the text as shown in the BillingInformation PDF, one way to do this is using the tab button.
+
+### Variables
+
+Remember the data we painstakingly organised earlier? Let’s use that data to print sendee’s addresses. This will vary from letter so we cannot individually type in the addesses, so let’s get the data. 
+
+Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this dropdown (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
+
+
+
