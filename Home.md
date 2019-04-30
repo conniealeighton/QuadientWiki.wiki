@@ -221,3 +221,67 @@ On the bottom of each page on the PDF is a page number. To create the page numbe
 If you are familiar with tables in Inspire Designer skip this chapter and go ahead to Calls Table. If you are not familiar we will review some fundamentals in this chapter to enable you to fly through creating the table for this letter.
 
 ### Calls Table
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableComplete.png" width="60% height "60%">
+
+Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. It will need to have a height large enough to hold 5 rows, at least 56mm.
+Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png" width="60% height "60%">
+
+This will display a window with options for the table.
+
+* There will be 5 columns for the headers.
+* There is 1 header row to hold all the 5 headers.
+* There will be 1 body row. It will repeat all the calls displayed. 
+* There will be 2 footers. The first will read ‘Continues on the Next Page’, this will only display when the page overflows onto a second page. The second footer will display the calls total price, this will only appear as the last row displayed.
+* The body will repeat by the ‘Call’ variable. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="60% height "60%">
+
+The first line of the table needs the following headings in the columns respectively: ‘Number’, ‘Date’, ‘Call Time Beginning’, ‘Units’, ‘Price(USD)’.
+
+In the Layout Tree go into Data -> Value -> Call -> Value. In the ‘Value’ folder you will see all the corresponding variables for each heading. Drag each variable in the value folder below its respective heading. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png" width="60% height "60%">
+
+If you look at the BillingInformation PDF you will notice any page with an overflow onto the next page has ‘Continues on the Next Page’ across one column, so it doesn’t need all 5 columns. You can merge columns by highlighting them right clicking and selecting ‘merge cells’
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/MergeCells.png" width="60% height "60%">
+
+In the newly merged cell on the third row type ‘Continues on the Next Page’. 
+On the final row write in the fourth column write:
+“Calls Total
+Calls Total Price” 
+And in the fifth column go into Data -> ID -> Value and use the the variables:
+“Calls Total
+Calls Total Price” 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsTotalCell.png" width="60% height "60%">
+
+Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganised. Perhaps we should rename the flow areas so we can better navigate the document.  
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Naming.png" width="60% height "60%">
+
+**Remember highlight an object and press F2 to rename it**
+
+Great! But try pressing F6 to proof the document…
+The problem is if there are too many call records to fit they cut off, we need to create a second page for the overflow. 
+
+Right click ‘Pages’ in the layout tree and select ‘Add New Page’. This new page will be more our call overflow. Rename ‘Page 1’ as ‘Calls1’ and ‘Page 2’ as ‘CallsOverflow’
+
+The CallsOverflow page is much more simple. Looking at the PDF of the call overflow page you will see it needs a heading ‘Calls (Continued)’, the continuation of the table and the page count. 
+
+Create a flow area for the ‘Calls (Continued)’ heading, this must be Arial Bold 16.
+You can copy and paste the page count at the bottom of the first page onto the CallsOverflow, if you don’t want to recreate it.
+
+Finally create a large flow area for the continuation of the table from Calls1. 
+Now we need to learn about the flow order tool. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowOrderTool.png" width="60% height "60%">
+
+This tool allows you continue an area flow. Select this tool and click the table on Calls1, then double click ‘CallsOverflow’ and click on the flow area you want the table to continue on. It should look like this:
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverFlow.png">
+
+‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
