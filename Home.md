@@ -250,7 +250,7 @@ You will note the rowsets have different types in brackets after the RowSet numb
 
 In your Layout Tree select ‘RowSet (header/footer)’ and look at the Layout Properties
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/HeaderAndFooter.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/HeaderAndFooter.png">
 
 We can that headers, footers and the body all have their own RowSet. Therefore if we wanted to 
 
