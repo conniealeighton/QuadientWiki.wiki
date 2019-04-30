@@ -227,7 +227,7 @@ If you are familiar with tables in Inspire Designer skip this chapter and go ahe
 Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. It will need to have a height large enough to hold 5 rows, at least 56mm.
 Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png" width="60%" height="60%">
 
 This will display a window with options for the table.
 
@@ -237,13 +237,15 @@ This will display a window with options for the table.
 * There will be 2 footers. The first will read ‘Continues on the Next Page’, this will only display when the page overflows onto a second page. The second footer will display the calls total price, this will only appear as the last row displayed.
 * The body will repeat by the ‘Call’ variable. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableOptions.png" width="60%" height="60%">
+
 
 The first line of the table needs the following headings in the columns respectively: ‘Number’, ‘Date’, ‘Call Time Beginning’, ‘Units’, ‘Price(USD)’.
 
 In the Layout Tree go into Data -> Value -> Call -> Value. In the ‘Value’ folder you will see all the corresponding variables for each heading. Drag each variable in the value folder below its respective heading. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png" width="60%" height="60%">
+
 
 If you look at the BillingInformation PDF you will notice any page with an overflow onto the next page has ‘Continues on the Next Page’ across one column, so it doesn’t need all 5 columns. You can merge columns by highlighting them right clicking and selecting ‘merge cells’
 
