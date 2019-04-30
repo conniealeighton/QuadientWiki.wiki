@@ -270,11 +270,15 @@ If you look at the BillingInformation PDF you will notice any page with an overf
 
 
 In the newly merged cell on the third row type ‘Continues on the Next Page’. 
-On the final row write in the fourth column write:
+
+On the final row in the fourth column type:
 “Calls Total
+
 Calls Total Price” 
+
 And in the fifth column go into Data -> ID -> Value and use the the variables:
 “Calls Total
+
 Calls Total Price” 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsTotalCell.png" width="60%" height="60%">
