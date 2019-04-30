@@ -303,8 +303,8 @@ The CallsOverflow page is much more simple. Looking at the PDF of the call overf
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsContinued.png" width="60%" height="60%">
 
 
-Create a flow area for the ‘Calls (Continued)’ heading, this must be Arial Bold 16.
-You can copy and paste the page count at the bottom of the first page onto the CallsOverflow, if you don’t want to recreate it.
+On your new CallsOverflow page create a flow area for the ‘Calls (Continued)’ heading in Arial Bold 16.
+You can copy and paste the page count at the bottom of the first page onto the CallsOverflow page if you don’t want to recreate it.
 
 Finally create a large flow area for the continuation of the table from Calls1. 
 Now we need to learn about the flow order tool. 
