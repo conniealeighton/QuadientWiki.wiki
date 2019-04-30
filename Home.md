@@ -1,3 +1,3 @@
-Welcome to the QuadientWiki wiki!
+Welcome to the QuadientWiki!
 
-![](/images/DataInput.png)
+![]([https://github.com/conniealeighton/QuadientWiki/Images//DataInput.png)
