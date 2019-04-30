@@ -214,7 +214,7 @@ On the bottom of each page on the PDF is a page number. To create the page numbe
 
 ### Creating the Table
 
-Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. The table needs to span most of the page as it does in the PDF, I would recommend about 80mm. Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
+Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. The table needs to span most of the page as it does in the PDF, I would recommend about 195mm. Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InsertTable.png">
 
