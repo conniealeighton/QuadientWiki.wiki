@@ -227,7 +227,7 @@ You must select:
 2. Header rows - these appear as the first row(s) of your table 
 3. Body rows - these are the rows in the middle (body) of the table. 
 4. Footer rows - these appear as the final row(s) of your table 
-5. Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable Variable - This is the variable the data will repeat over. If we were repeating by the ‘Call’ data we inputted earlier every row would print data from each individual call record inside the data.
+5. Repeat body by variable - you must check this if you want any data to repeat e.g. if there are multiple rows for the same variable Variable - This is the variable the data will repeat over. We are repeating by the ‘Call’ data we inputted earlier every row must print data from each individual call record inside the data.
 
 Our table will have; 5 columns, 1 header row, 1 body row, 2 footer rows and repeat by the ‘Call’ variable.
 
