@@ -335,3 +335,8 @@ Let's discuss what we've just done.
 2) We want our conditional RowSet to have the condition of 'overflow', meaning if the page overflows this condition will be true, so the row will display. 
 3) The default is set to empty. If the condition of overflow is not met the row will be empty.
 
+If you click F6 you will see the 'Continues on the Next Page' only displays when there is an overflow.
+
+Now we want the final row to only display on the last page. Click through the different RowSets and make sure you know which RowSet corresponds to the fourth row and which corresponds to the third row. 
+
+You will note that the Footer and the Last Footer automatically have the multiple RowSets selected rather than the specific single RowSets. For the footer RowSet select the single row that corresponds to the third row, and for the Last Footer select the single row that corresponds to the fourth row in the table.
