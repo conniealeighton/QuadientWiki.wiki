@@ -205,7 +205,7 @@ But this still isn’t quite right, the font should be Arial Bold 10 for the tex
 But we still need a margin, you will see on the BillingInformation PDF the address text is more central. Let’s go back to our AddressBorder in the BorderStyles of the layout tree. 
 In the AddressBorder layout properties select the margin tab. Set the left margin to 15mm and the top margin as 6mm. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png" width="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png">
 
 ### Header
 We will begin creating the page displaying the bill for the calls (rather than the internet). Create a header for the calls in arial bold 16, use the PDF for reference for the placement of this header. 
