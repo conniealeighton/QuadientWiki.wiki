@@ -213,7 +213,7 @@ We will begin creating the page displaying the bill for the calls (rather than t
 ### Page Number
 
 On the bottom of each page on the PDF is a page number. To create the page number create a flow area on the bottom of the page. For the correct page counter variables go into Data and then System Variables. You will see the variable ‘Page Counter’ which displays the page number. You will also see the variable ‘PagesPerRecord’ this displays how many pages on each record.  Into your new flow area drag Page Counter then write ‘of’ and then drag ‘PagesPerRecord’. It should look like this: 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageNumber.png" width="20% height "20%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageNumber.png" width="20%" height="20%">
 
 
 ### Table Basics
