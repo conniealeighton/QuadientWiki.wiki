@@ -317,4 +317,8 @@ This tool allows you continue an area flow. Select this tool and click the table
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverFlow.png">
 
-On the third row of the table‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
+On the third row of the table ‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
+
+Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, for both footers these are the same do it doesn't matter which you select. You should see two single rows inside of it. When you select either of the rows -if you turned the highlight feature described earlier on - you should see the corresponding row highlight. Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Create new Item' button.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
