@@ -1,5 +1,3 @@
-Welcome to the QuadientWiki!
-
 This document will explore different ways of following a specification to build a product, it will look at tips and tricks for using Quadient Inspire and complete one of the Assessments Quadient assigns in their ‘Inspire Designer Basic’ qualification.
 
 ## Basic Certification 3
