@@ -249,7 +249,8 @@ In the Layout Tree go into Data -> Value -> Call -> Value. In the ‘Value’ fo
 
 If you look at the BillingInformation PDF you will notice any page with an overflow onto the next page has ‘Continues on the Next Page’ across one column, so it doesn’t need all 5 columns. You can merge columns by highlighting them right clicking and selecting ‘merge cells’
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/MergeCells.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/MergeCells.png" width="60%" height="60%">
+
 
 In the newly merged cell on the third row type ‘Continues on the Next Page’. 
 On the final row write in the fourth column write:
@@ -259,7 +260,8 @@ And in the fifth column go into Data -> ID -> Value and use the the variables:
 “Calls Total
 Calls Total Price” 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsTotalCell.png" width="60% height "60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsTotalCell.png" width="60%" height="60%">
+
 
 Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganised. Perhaps we should rename the flow areas so we can better navigate the document.  
 
