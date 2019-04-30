@@ -296,9 +296,12 @@ Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganise
 Great! But try pressing F6 to proof the document…
 The problem is if there are too many call records to fit they cut off, we need to create a second page for the overflow. 
 
-Right click ‘Pages’ in the layout tree and select ‘Add New Page’. This new page will be more our call overflow. Rename ‘Page 1’ as ‘Calls1’ and ‘Page 2’ as ‘CallsOverflow’
+Right click ‘Pages’ in the layout tree and select ‘Add New Page’. This new page will be for our call overflow. Rename ‘Page 1’ as ‘Calls1’ and ‘Page 2’ as ‘CallsOverflow’.
 
 The CallsOverflow page is much more simple. Looking at the PDF of the call overflow page you will see it needs a heading ‘Calls (Continued)’, the continuation of the table and the page count. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsOverflow.png" width="20%" height="20%">
+
 
 Create a flow area for the ‘Calls (Continued)’ heading, this must be Arial Bold 16.
 You can copy and paste the page count at the bottom of the first page onto the CallsOverflow, if you don’t want to recreate it.
