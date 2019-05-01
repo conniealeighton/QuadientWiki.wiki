@@ -399,5 +399,10 @@ The Date must be right aligned. The Date will need its own paragraph style to ad
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/1mmBefore.png">
 
+If you press F6 to proof the document you will see the repeated variables for 'Date' are now not inline. 
 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateNotInLine.png">
 
+Create a final paragraph style, the same as your previous one for 'Date' but without the 1mm before.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateInLine.png">
