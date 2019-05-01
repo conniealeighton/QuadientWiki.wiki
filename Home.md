@@ -421,7 +421,7 @@ So we need 5 pages
 1) A call page
 2) A call overflow page
 
-(we did these together)
+**We did 1 and 2 together**
 
 3) A page for internet for users that subscribe to both calls and internet
 
@@ -435,6 +435,7 @@ So we need 5 pages
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnly.png">
 
+Make these final three pages yourself using the same methods we used to make the first two pages.
 
 ### Data Transformer
 
