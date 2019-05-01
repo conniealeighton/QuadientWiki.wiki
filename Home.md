@@ -417,25 +417,21 @@ Phew! You've now created your 'Calls' page with an overflow page. If you look at
 
 The PDF shows that when the recipient has internet only the first page of the internet displays the recipient and sender's address. Whereas when they have calls _and_ internet the first page of the internet bill has a layout is very similar to the call overflow layout.
 
-So we need 6 pages
+So we need 5 pages
 1) A call page
 2) A call overflow page
 
 **We did 1 and 2 together**
 
-3) A page for internet for users that subscribe to both calls and internet
+3) A page for the internet for users that subscribe to both calls and internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsAndInternet.png">
 
-4) An overflow internet page
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOverflow.png">
-
-5) A page for users that only subscribe to the internet
+4) A page for users that only subscribe to the internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnly.png">
 
-6) An overflow page for users that only subscribe to the internet
+5) An overflow page for users that only subscribe to the internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnlyOverflow.png">
 
