@@ -452,11 +452,46 @@ else
    }
 ```
 
-This script is saying that if variable InternetConnectionsTotal - this is a variable we were given with the data. It gives us the number of records in the internet connection - is empty and Calls total is not empty output 'true' otherwise output 'false'. 
+This script looks at the variable InternetConnectionsTotal, this is a variable we were given with the data in DataInput. It gives us the number of records for each internet connection. If this variable doesn't contain any records (is empty) and Calls total is not empty this variable will output 'true' otherwise output 'false'. 
 
 This means:
 
-* If there are no internet connections and there do exist calls the variable 'CallsOnly' will return true
+* If there are no internet connection records and there does exist call records the variable 'CallsOnly' will return true
 * Any other scenario means 'CallsOnly' will return false.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/CallsOnly/....png">
+
+Looking at this code try and create two more variables. 'CallsAndInternet' and 'InternetOnly' don't worry if you're not sure, just look ahead and copy the code in the document.
+
+**Note: there are several ways to write this code, if yours doesn't match mine it doesn't mean it isn't correct.**
+
+
+
+CallsAndInternet:
+
+```
+if(not (InternetConnectionsTotal.isEmpty()) and CallsTotal.isEmpty() )
+   {
+   return true;
+   }
+else
+   {
+      return false;
+   }
+```
+
+InternetOnly: 
+
+```if(not (InternetConnectionsTotal.isEmpty()) and CallsTotal.isEmpty() )
+   {
+   return true;
+   }
+else
+   {
+      return false;
+   }
+```
+
+
 
 
