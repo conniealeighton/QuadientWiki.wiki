@@ -322,7 +322,8 @@ On the third row of the table ‘Continues on Next Page’ appears on every page
 Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, for both footers these are the same do it doesn't matter which you select. You should see two single rows inside of it. When you select either of the rows -if you turned the highlight feature described earlier on - you should see the corresponding row highlight. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows1.png">
-** You can see the RowSet which is selected in the Layout Tree will correspond to a row in the table **
+
+**You can see the RowSet which is selected in the Layout Tree will correspond to a row in the table**
 
 
 
