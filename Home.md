@@ -393,10 +393,11 @@ We're nearly there! But the size of the rows isn't quite right, use the same met
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableStyled.png">
 
-Using a paragraph style you need to right align the 'date' heading to match the PDF.
-
 The only issue is the headings are too close to the top of the table, we need to add space before the text. This can be done by creating a new paragraph style and apply it to our header text. In the 'General' tab of this style, under 'Space before on the first' select 'Yes'. Under 'Space before' I suggest 1mm, but you can try different styles and see what looks right to you.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/1mmBefore.png">
+The Date must be right aligned. The Date will need its own paragraph style to add a space before, align it right and also a 2mm 'Right indent' so it is not too far right to be touching the 'Call Time Beginning' cell. This can be done on the 'General' tab of the Layout Properties.
 
-The difference is subtle, but you can see the difference between the space before the text on the header.
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/1mmBefore/TableStyled.png">
+
+
+
