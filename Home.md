@@ -356,3 +356,24 @@ You will note that the Footer and the Last Footer automatically have the multipl
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NewHeaderAndFooter.png">
 
 Now we can see that the footer (RowSet 6) will display on every page as the footer and the last footer (RowSet 7) will display only as the final footer. We have changed the footers from multiple rows to specific RowSets.
+
+### Table Border Style 
+* Your table header should be Arial Bold 11. 
+* Your footer should be Arial Regular 10.
+* Your last footer should be Arial Bold 10.
+* Your body should be Arial Regular 10. It also must be centre aligned. You can centre align text by either:
+1) highlighting the text you want to edit and selecting the 'Aligns paragraph centre' button. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign1.png">
+
+2) Or you can create a new paragraph style by right clicking 'ParagraphStyles' in the layout tree selecting 'Insert Paragraph Style' creating a new paragraph style. Be sure to give rename it clearly e.g. 'centre align text'. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign2.png">
+
+Click you new paragraph style and in the Layout Properties in the 'General' tab under alignment drop down select 'centre'.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign3.png">
+
+Now Highlight your text and on the drop down in the toolbar select your new paragraph style.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
