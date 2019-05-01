@@ -436,7 +436,13 @@ So we need 5 pages
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnlyOverflow.png">
 
 
-Make these final three pages yourself using the same methods we used to make the first two pages. Name these pages; CallsAndInternet, InternetOverflow and InternetOnly, InternetOnlyOverflow respectively. 
+Make these final three pages yourself using the same methods we used to make the first two pages. Name these pages; CallsAndInternet, Internet1, InternetOverflow respectively.
+
+Remember to use the overflow tool so that the pages overflow correctly.
+
+**Hint: CallsAndInternet will overflow to itself, just double click the overflow tool on the table **
+
+Hint the  
 
 ### Data Transformer
 
@@ -527,6 +533,18 @@ else
 
 ### Page Logic
 
+You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
+
+There are three possible scenarios, the recipient either:
+1) Has too many calls and needs the page to over flow to the CallsOverflow page
+2) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
+3) Have no more pages and this is the final page
+
+Therefore we need 3 variables for the 'Next Page' tab. There should already be a default variable, select the 'Creates a page condition' button to create 2 more.
+
+<INSERT NEXT PAGE IMAGE HERE>
+
+The default should be empty, so if conditions 1 and 2 aren't met, it will default to condition 3.
 
 
 In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
