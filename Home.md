@@ -407,6 +407,35 @@ Create a final paragraph style, right aligned with a 2mm right indent.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateInLine.png">
 
+### Other Pages
+
+Phew! You've now created your 'Calls' page with an overflow page. If you look at the PDF you will see this letter can have 3 different variants:
+
+1) Calls only
+2) Internet and calls
+3) Internet only. 
+
+The PDF shows that when the recipient has internet only the first page of the internet displays the recipient and sender's address. Whereas when they have calls _and_ internet the first page of the internet bill has a layout is very similar to the call overflow layout.
+
+So we need 5 pages
+1) A call page
+2) A call overflow page
+
+(we did these together)
+
+3) A page for internet for users that subscribe to both calls and internet
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsAndInternet.png">
+
+4) An overflow internet page
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOverflow.png">
+
+5) A page for users that only subscribe to the internet
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnly.png">
+
+
 ### Data Transformer
 
 If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who subscribes to internet only and has no need for a 'calls' page in her letter.
@@ -417,7 +446,7 @@ We need a way to tell the layout who needs which letter, so people don't receive
 
 For this we need the DataTransformer. This is a module that allows us to edit pre-existing data, for example later we will be editing the date format. But for now we will be using it to script new variables for the data.
 
-Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
+Go back onto your main workflow and in the modules find the DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformer.png">
 
@@ -491,6 +520,7 @@ else
       return false;
    }
 ```
+
 
 
 
