@@ -403,6 +403,24 @@ If you press F6 to proof the document you will see the repeated variables for 'D
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateNotInLine.png">
 
-Create a final paragraph style, the same as your previous one for 'Date' but without the 1mm before.
+Create a final paragraph style, right aligned with a 2mm right indent. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateInLine.png">
+
+### Page display
+
+If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who is on Internet only. 
+
+**Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
+
+In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
+
+Now we can have our pages display only if certain variables are met. Let's create one! 
+
+Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect'.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformer.png">
+
+Double click on the data transformer and we can see all our variables 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerProperties.png">
