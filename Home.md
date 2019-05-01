@@ -425,8 +425,15 @@ Double click on the data transformer and we can see all our variables
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerProperties.png">
 
-In
+In the bottom right of the data transformer you will see a 'Creates an unlinked field' button. An unlinked field does not inherit any content and can be used to add new values to the records being read through this module. So it is just creating a new variable.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/UnlinkedField.png">
 
+Click this button and create a string. Name your new field 'CallsOnly'. This field will be used to tell the layout that when this variable is true the person the bill is being sent to is only being billed for calls (rather than internet or internet and calls). 
+
+For this new variable under the 'Field Converter' drop down select script. We will script some code that will tell the layout if the recipient of the letter subscribes to calls only. 
+
+Under the default tab click the '...' button
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/....png">
 
