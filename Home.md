@@ -407,15 +407,15 @@ Create a final paragraph style, right aligned with a 2mm right indent.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateInLine.png">
 
-### Page display
+### Data Transformer
 
 If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who is on Internet only. 
 
 **Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
 
-In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
+We need a way to tell the layout who needs which letter, so people don't receive letters with a heading and an empty table for a service they don't use.
 
-Now we can have our pages display only if certain variables are met. Let's create one! 
+For this we need the DataTransformer. This is a module that allows us to edit pre-existing data, for example later we will be editing the date format, or to script new variables for the data.
 
 Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
 
@@ -461,7 +461,7 @@ This means:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsOnly.png">
 
-Looking at this code try and create two more variables. 'CallsAndInternet' and 'InternetOnly' don't worry if you're not sure, just look ahead and copy the code in the document.
+Looking at this code try and create two more variables. 'CallsAndInternet' and 'InternetOnly' inside the DataTransformer. Don't worry if you're not sure, just look ahead and use the code in the document.
 
 **Note: there are several ways to write this code, if yours doesn't match mine it doesn't mean it isn't correct.**
 
@@ -494,4 +494,11 @@ else
 
 
 
+
+
+
+
+In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
+
+Now we can have our pages display only if certain variables are met. Let's create one! 
 
