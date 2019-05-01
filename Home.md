@@ -331,9 +331,10 @@ The 'Default' will be the row that automatically displays if no other conditions
 
 Let's discuss what we've just done. 
 
-1) We can see the default RowSet is 6 1. The default RowSet will be the RowSet we've already edited i.e. the RowSet that reads 'Continues on the Next Page'. We want the 'Continues on the Next Page' to only read on the conditional not the default, so we give the conditional this RowSet of    6 1.
-2) We want our conditional RowSet to have the condition of 'overflow', meaning if the page overflows this condition will be true, so the row will display. 
-3) The default is set to empty. If the condition of overflow is not met the row will be empty.
+1) We can see there is already a default RowSet and we have created a new RowSet to be our conditional.
+2) The default RowSet is 6 1. The default RowSet will be the RowSet we've already edited i.e. the RowSet that reads 'Continues on the Next Page'. We want the 'Continues on the Next Page' to only read on the conditional not the default, so we give the conditional this RowSet of    6 1.
+3) We want our conditional RowSet to have the condition of 'overflow', meaning if the page overflows this condition will be true, so the row will display. 
+4) The default is set to empty. If the condition of overflow is not met the row will be empty.
 
 If you click F6 you will see the 'Continues on the Next Page' only displays when there is an overflow.
 
