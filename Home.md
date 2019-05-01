@@ -417,10 +417,16 @@ In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you 
 
 Now we can have our pages display only if certain variables are met. Let's create one! 
 
-Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect'.
+Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformer.png">
 
 Double click on the data transformer and we can see all our variables 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerProperties.png">
+
+In
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/UnlinkedField.png">
+
+
