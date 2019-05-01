@@ -319,7 +319,13 @@ This tool allows you continue an area flow. Select this tool and click the table
 
 On the third row of the table ‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
 
-Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, for both footers these are the same do it doesn't matter which you select. You should see two single rows inside of it. When you select either of the rows -if you turned the highlight feature described earlier on - you should see the corresponding row highlight. Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Create new Item' button and select 'Select by condition'.
+Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, for both footers these are the same do it doesn't matter which you select. You should see two single rows inside of it. When you select either of the rows -if you turned the highlight feature described earlier on - you should see the corresponding row highlight. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows1.png">
+**You can see the RowSet which is selected in the Layout Tree will correspond to a row in the table**
+
+
+Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Create new Item' button and select 'Select by condition'.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
 
@@ -340,7 +346,7 @@ If you click F6 you will see the 'Continues on the Next Page' only displays when
 
 Now we want the final row to only display on the last page. Click through the different RowSets and make sure you know which RowSet corresponds to the fourth row and which corresponds to the third row. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows.png">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows2.png">
 
 
 You will note that the Footer and the Last Footer automatically have the multiple RowSets selected rather than the specific single RowSets. For the footer RowSet select the single row that corresponds to the third row, and for the Last Footer select the single row that corresponds to the fourth row in the table.
