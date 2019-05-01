@@ -331,9 +331,9 @@ Select the third row with 'Continues on the Next Page'. When you click this row 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
 
-This means that there are two rows inside the third row of the table that we can select conditions for. Note the default RowSet and select this as the RowSet for the Empty Variable. 
+This means that there are two rows inside the third row of the table that we can select conditions for. For the new RowSet we created under the 'RowSet ' drop down select the same RowSet that the default uses, then under its 'Variable' drop down select 'Overflow'.
 
-The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop down. This means that the default will be that ‘Continues on the Next Page’ will not display as it is empty. There should also be an 'Empty' variable, click this drop down and select 'Overflow'. This means that if there is an overflow it will display ‘Continues on Next Page’.
+The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop down. This means that the default will be that ‘Continues on the Next Page’ will not display as it is empty. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SelectByCondition.png">
 
