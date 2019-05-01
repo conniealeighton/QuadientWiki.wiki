@@ -98,6 +98,8 @@ To delete a flow area simply right click and select ‘delete’.
 
 If you look at the layout tree on the left of the window. Under ‘Pages’, then under ‘Page 1’ you will see the flow area you have created. If you click your flow area in the Layout Tree you will see the corresponding flow area highlight on the page.
 
+**If your struggling to select anything make sure the selection tool (the mouse icon) in the top left of the screen is selected.**
+
 Select the flow area and you will see the position of your flow area display on the bottom left of the screen.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png" width="60%" height="60%">
@@ -387,7 +389,14 @@ If you find you text is squashed in a cell, double click the cell and press ctrl
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize.png">
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize2.png">
 
-We're nearly there! But the size of the rows isn't quite right, use the same method of clicking inside a cell and pressing ctrl to resize the cell height. You can press F6 and compare to the PDF until you find a height that looks correct and prints the same amount of call records per page as displayed on the PDF.
+We're nearly there! But the size of the rows isn't quite right, use the same method of clicking inside a cell and pressing ctrl to resize the cell height. You can press F6 and compare to the PDF until you find a height that looks correct and prints the same amount of call records per page as displayed on the PDF. Look at the size and position of all your flow areas and try to edit them to look as similar to the PDF as possible. 
 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableStyled.png">
 
+Using a paragraph style you need to right align the 'date' heading to match the PDF.
 
+The only issue is the headings are too close to the top of the table, we need to add space before the text. This can be done by creating a new paragraph style and apply it to our header text. In the 'General' tab of this style, under 'Space before on the first' select 'Yes'. Under 'Space before' I suggest 1mm, but you can try different styles and see what looks right to you.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/1mmBefore.png">
+
+The difference is subtle, but you can see the difference between the space before the text on the header.
