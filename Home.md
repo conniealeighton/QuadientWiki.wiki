@@ -359,7 +359,7 @@ Now we can see that the footer (RowSet 6) will display on every page as the foot
 
 ### Table Border Style 
 
-Our table must be the same grey as the address bar. 
+Using the same method as we did for the address bar create a new border style giving the table the same grey fill and rounded corners.
 
 * Your table header should be Arial Bold 11. 
 * Your footer should be Arial Regular 10.
@@ -386,4 +386,8 @@ If you find you text is squashed in a cell, double click the cell and press ctrl
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize.png">
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize2.png">
+
+We're nearly there! But the size of the rows isn't quite right, use the same method of clicking inside a cell and pressing ctrl to resize the cell height. You can press F6 and compare to the PDF until you find a height that looks correct and prints the same amount of call records per page as displayed on the PDF.
+
+
 
