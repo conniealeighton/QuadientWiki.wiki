@@ -397,7 +397,7 @@ The only issue is the headings are too close to the top of the table, we need to
 
 The Date must be right aligned. The Date will need its own paragraph style to add a space before, align it right and also a 2mm 'Right indent' so it is not too far right to be touching the 'Call Time Beginning' cell. This can be done on the 'General' tab of the Layout Properties.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/1mmBefore/TableStyled.png">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/1mmBefore.png">
 
 
 
