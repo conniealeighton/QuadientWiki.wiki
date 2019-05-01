@@ -243,7 +243,7 @@ You will note the rowsets have different types in brackets after the RowSet numb
 
 It can be quite difficult to view which object corresponds to the selected object in the flow area. I suggest you go select view at the top of the screen click ‘Highlight Selected Object’. If you expand the table in the layout tree you will see that the ‘RowSet (header/footer)’. Expand this and any RowSet you select will correspond to the rowset highlighted on the page.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Highlight.png">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows1.png">
 
 In your Layout Tree select ‘RowSet (header/footer)’ and look at the Layout Properties. We can see that the header, footer and the body all have their own RowSet.
  
