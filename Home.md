@@ -340,4 +340,7 @@ If you click F6 you will see the 'Continues on the Next Page' only displays when
 
 Now we want the final row to only display on the last page. Click through the different RowSets and make sure you know which RowSet corresponds to the fourth row and which corresponds to the third row. 
 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows.png">
+
+
 You will note that the Footer and the Last Footer automatically have the multiple RowSets selected rather than the specific single RowSets. For the footer RowSet select the single row that corresponds to the third row, and for the Last Footer select the single row that corresponds to the fourth row in the table.
