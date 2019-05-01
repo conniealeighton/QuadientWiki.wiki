@@ -521,7 +521,8 @@ else
 
 InternetOnly: 
 
-```if(not (InternetConnectionsTotal.isEmpty()) and CallsTotal.isEmpty() )
+```
+if(not (InternetConnectionsTotal.isEmpty()) and CallsTotal.isEmpty() )
    {
    return true;
    }
