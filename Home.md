@@ -441,14 +441,16 @@ For the 'Output type' select 'bool'. This means the output of the script will al
 
 For the script paste in:
 
-```if(InternetConnectionsTotal.isEmpty() and not CallsTotal.isEmpty())
+```
+if(InternetConnectionsTotal.isEmpty() and not CallsTotal.isEmpty())
    {
    return true;
    }
 else
    {
       return false;
-   }```
+   }
+```
 
 This script is saying that if variable InternetConnectionsTotal - this is a variable we were given with the data. It gives us the number of records in the internet connection - is empty and Calls total is not empty output 'true' otherwise output 'false'. 
 
