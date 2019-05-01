@@ -415,7 +415,7 @@ If you press F6 to proof the document you may note that the table for 'Calls' di
 
 We need a way to tell the layout who needs which letter, so people don't receive letters with a heading and an empty table for a service they don't use.
 
-For this we need the DataTransformer. This is a module that allows us to edit pre-existing data, for example later we will be editing the date format, or to script new variables for the data.
+For this we need the DataTransformer. This is a module that allows us to edit pre-existing data, for example later we will be editing the date format. But for now we will be using it to script new variables for the data.
 
 Go back onto your main workflow and in the modules find a DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
 
