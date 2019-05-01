@@ -409,7 +409,7 @@ Create a final paragraph style, right aligned with a 2mm right indent.
 
 ### Data Transformer
 
-If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who is on Internet only. 
+If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who subscribes to internet only and has no need for a 'calls' page in her letter.
 
 **Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
 
