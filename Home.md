@@ -470,6 +470,14 @@ In the bottom right of the data transformer you will see a 'Creates an unlinked 
 
 Click this button and select 'string' on the drop down that will pop-up. Name your new field 'CallsOnly'. This field will be used to tell the layout that when this variable is true the person that the bill is being sent to is only being billed for calls (rather than internet or internet and calls). 
 
+Make sure it looks like this with the new field in line with the ID variable: 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerPropertiesCorrected.png">
+
+and not like this with the new field above the ID variable
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerPropertiesWrong.png">
+
 For this new variable under the 'Field Converter' drop down select script. We will script some code that will tell the layout if the recipient of the letter subscribes to calls only. 
 
 Under the default column click the '...' button
@@ -531,6 +539,8 @@ else
       return false;
    }
 ```
+
+
 
 ### Page Logic
 
