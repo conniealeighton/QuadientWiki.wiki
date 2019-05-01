@@ -358,6 +358,9 @@ You will note that the Footer and the Last Footer automatically have the multipl
 Now we can see that the footer (RowSet 6) will display on every page as the footer and the last footer (RowSet 7) will display only as the final footer. We have changed the footers from multiple rows to specific RowSets.
 
 ### Table Border Style 
+
+Our table must be the same grey as the address bar. 
+
 * Your table header should be Arial Bold 11. 
 * Your footer should be Arial Regular 10.
 * Your last footer should be Arial Bold 10.
@@ -370,10 +373,17 @@ Now we can see that the footer (RowSet 6) will display on every page as the foot
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign2.png">
 
-Click you new paragraph style and in the Layout Properties in the 'General' tab under alignment drop down select 'centre'.
+Click you new paragraph style and in the Layout Properties in the 'General' tab under the 'Alignment' drop down select 'Center'.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign3.png">
+
 
 Now Highlight your text and on the drop down in the toolbar select your new paragraph style.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
+
+If you find you text is squashed in a cell, double click the cell and press ctrl you will find a tool will appear if you click the edge of the cell that will allow you to change the size of the cell.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize.png">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize2.png">
+
