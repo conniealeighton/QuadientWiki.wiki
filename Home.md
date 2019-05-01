@@ -459,7 +459,7 @@ This means:
 * If there are no internet connection records and there does exist call records the variable 'CallsOnly' will return true
 * Any other scenario means 'CallsOnly' will return false.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/CallsOnly/....png">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsOnly.png">
 
 Looking at this code try and create two more variables. 'CallsAndInternet' and 'InternetOnly' don't worry if you're not sure, just look ahead and copy the code in the document.
 
