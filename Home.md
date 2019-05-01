@@ -327,7 +327,7 @@ Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, fo
 
 
 
-Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Create new Item' button and select 'Select by condition'.
+Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Creates a new Item' button and select 'Select by condition'.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
 
