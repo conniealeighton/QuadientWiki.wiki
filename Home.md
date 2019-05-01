@@ -352,3 +352,7 @@ Now we want the final row to only display on the last page. Click through the di
 
 
 You will note that the Footer and the Last Footer automatically have the multiple RowSets selected rather than the specific single RowSets. For the footer RowSet select the single row that corresponds to the third row, and for the Last Footer select the single row that corresponds to the fourth row in the table.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NewHeaderAndFooter.png">
+
+Now we can see that the footer (RowSet 6) will display on every page as the footer and the last footer (RowSet 7) will display only as the final footer. We have changed the footers from multiple rows to specific RowSets.
