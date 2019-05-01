@@ -474,7 +474,7 @@ Make sure it looks like this with the new field in line with the ID variable:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerPropertiesCorrected.png">
 
-and not like this with the new field above the ID variable
+and not like this with the new field 'CallsOnly' above the ID variable
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerPropertiesWrong.png">
 
