@@ -548,7 +548,9 @@ You should have created 5 pages by now, but we still need to tell the layout whe
 
 There are three possible scenarios, the recipient either:
 A) Has too many calls and needs the page to over flow to the CallsOverflow page
+
 B) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
+
 C) Have no more pages and this is the final page
 
 Therefore we need 3 variables for the 'Next Page' tab. There should already be a default variable, select the 'Creates a page condition' button in the bottom right corner of the layout properties and create 2 more variables.
