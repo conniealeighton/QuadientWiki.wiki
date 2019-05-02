@@ -133,6 +133,8 @@ The brief for this project states the document we create does not need to be pix
 
 Now our flow area needs to be the same grey as shown in the PDF we are trying to recreate. To create a colour, in the layout tree find ‘FillStyles’, right click and select ‘Insert Fill Style’. 
 
+**Note: if you're ever struggling to find something in the layout tree, press F3 to bring up a search bar**
+
 Select your newly created fill style to bring up the Layout Properties in the bottom left. Under the 'Type' drop-down select ‘color’. This will bring up a new ‘Color’ drop-down, select ‘Create New Color’. This will display a colour wheel. For the correct shade of grey choose:
 
 R: 230
@@ -141,7 +143,6 @@ G: 230
 
 B: 230
 
-**Note: if you're ever struggling to find something in the layout tree, press F3 to bring up a search bar**
 
 You have now created a fill style with the correct shade of grey. Now you can create a border for the address flow, and fill it with our newly created color. It is recommended you always name everything in your layout tree an easily recognisable name. To rename an object press ‘F2’ and type in what you would like to rename your object, for example ‘grey’. 
 
