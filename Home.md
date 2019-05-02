@@ -120,11 +120,12 @@ To delete a flow area simply right click and select ‘delete’.
 
 If you look at the layout tree on the left of the window. Under ‘Pages’, then under ‘Page 1’ you will see the flow area you have created. If you click your flow area in the Layout Tree you will see the corresponding flow area highlight on the page.
 
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png">
+
+
 **If you are struggling to select your flow make sure the selection tool (the mouse icon) in the top left of the screen is selected.**
 
-Select the flow area in the Layout Tree and you will see the corresponding flow area display on your Layout
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png">
+If you select a flow area you can all see its position. This will display on the bottom left of the screen under 'Layout Properties'.
 
 The brief for this project states the document we create does not need to be pixel perfect, so you can use your own judgement as to the size and position of the address flow area. You can either drag the flow area in the correct position or you can select the x and y coordinates in the flow area position tab, shown in the image above. To bring up this tab you just need to select the flow area you want to edit on either the displayed page or in the layout tree.
 
