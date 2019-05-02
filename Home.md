@@ -135,7 +135,7 @@ Now our flow area needs to be the same grey as shown in the PDF we are trying to
 
 **Note: if you're ever struggling to find something in the layout tree, press F3 to bring up a search bar**
 
-Select your newly created fill style to bring up the Layout Properties in the bottom left. Under the 'Type' drop-down select ‘color’. This will bring up a new ‘Color’ drop-down, select ‘Create New Color’. This will display a colour wheel. For the correct shade of grey choose:
+Select your newly created fill style to bring up the Layout Properties in the bottom left. Under the 'Type' drop-down select ‘color’. This will bring up a new ‘Color’ drop-down, select ‘Create New Color’, which will display a colour wheel. For the correct shade of grey choose:
 
 R: 230
 
