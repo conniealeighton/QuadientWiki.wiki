@@ -2,13 +2,13 @@ This page will explore different ways of following a specification to build a pr
 
 ## Telecom letter
 
-The page has been written to be followed along with, so I would recommend you download this following file and follow along with the instructions.
+The wiki page has been written as a document to be followed along with rather than read as a stand-alone page. I would therefore recommend you download the following file and follow along and create this letter with me.
 
 Use the following link to download all the files you need to follow this page.
 
 [Follow this link](https://drive.google.com/drive/folders/1Duvoo1wXVh1PLC52FAeP-Rv1huNZ8R0h?usp=sharing)
 
-Take a look at the BillingInformation PDF. This is the product we're hoping to create: 
+Take a look at the BillingInformation PDF file. This is the product we're hoping to create: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FinishedProduct.png" width="60%" height="60%">
 
