@@ -158,17 +158,19 @@ Our address flow, as shown on the PDF will need a grey fill style and rounded co
 
 To create a border in the Layout Tree right click on ‘BorderStyles’ and select ‘Insert Border Style’. You can rename this object, it will be used as a border for the address flow, so something similar to ‘AddressBorder’ would be a good fit for the name.
 
-Now we need to give our flow area this border style we are creating. Select the flow area for the address and go onto the ‘Border’ tab. Under the ‘Border Style’ drop-down select the border style you just created. And as we want our border to fill the whole flow area, under the ‘Type’ drop-down select ‘Full area’.
+Now we need to give our flow area this border style we are creating. Select the flow area for the address and in the Layout Properties go onto the ‘Border’ tab. Under the ‘Border Style’ drop-down select the border style you just created. And as we want our border to fill the whole flow area, under the ‘Type’ drop-down select ‘Full area’.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressBorder.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressBorder.png">
 
-On our newly created ‘AddressBorder’ we need to add the grey we just created to the border. Click the AddressBorder object open its layout properties and select the ‘Shading’ tab. In the tab, on the ‘Fill’ drop-down select the grey you just created. This means any flow area with the border style we are editing will be filled with the colour we just selected.  
+On our newly created ‘AddressBorder’ we need to add the grey we just created to the border. Click the AddressBorder object to open its Layout Properties and select the ‘Shading’ tab. In the tab, on the ‘Fill’ drop-down select the grey you just created. 
 
-Your page layout should now look like this: 
+This means any flow area with the border style we are editing will be filled with the colour we just selected.  
+
+Your flow area should now look like this: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SharpCorners.png" width="60%" height="60%">
 
-However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our ‘AddressBorder’ border style. In it’s layout properties select the ‘Lines/Corners’ tab under the ‘Corner’ drop-down select round. You may note this will round the corners of the flow area, but they look too round! Reduce the  ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
+However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our AddressBorder. In the AdressBorder Layout Properties select the ‘Lines/Corners’ tab and under the ‘Corner’ drop-down select round. You can see this will round the corners of the flow area, but they look too round! Reduce the ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SoftCorners.png" width="60%" height="60%">
 
@@ -177,7 +179,7 @@ If we have several flow areas using, for example, the grey we created, and our c
 
 ### Logo
 
-Now let’s add the logo you will see in the top left of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will see this logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
+Now let’s add the logo you will see in the top left of the first page of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will see this logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%">
 
