@@ -553,7 +553,8 @@ There are three possible scenarios, the recipient either:
 
 Therefore we need 3 variables for the 'Next Page' tab. There should already be a default variable, select the 'Creates a page condition' button to create 2 more.
 
-<INSERT NEXT PAGE IMAGE HERE>
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPage.png">
+
 
 The default should be empty, so if conditions 1 and 2 aren't met, it will default to condition 3.
 
