@@ -619,11 +619,21 @@ Try to do the remaining 3 pages yourself. If not don't worry, the answers are be
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternetOverflow.png">
 
-Great! You now how a working letter! 
+Great! You can press F6 and proof your letter. You now how a working letter! 
 
-**Tiding up**
+### Tiding up
 
-Last step, lets look at ways to neaten up our letters and make sure they all look the same. 
+Last step, lets look at ways to neaten up our letter and make sure all the pages look the same. 
+
+If you press the select tool (the mouse icon in the top left of the screen) and select any of our flow areas you will see the position in the layout properties.
+
+Firstly let's select the logo. You can see the X and Y position, its length and its width.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Position.png">
+
+* Make sure on every page the logo, recipient address, company address, and page count are in the exact same position and are the same size on every page.
+* Make sure all the tables and headers on Calls1 and Internet1 have the same height, width and position.
+* Make sure all the tables and headers on CallsOverflow, CallsAndInternet and InternetOverflow have the same height, width and position.
 
 
 
