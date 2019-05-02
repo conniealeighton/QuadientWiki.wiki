@@ -220,12 +220,17 @@ Looking at the PDF the first line of the address is the name. We can find the na
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png" width="60%" height="60%">
 
 Name
+
 AddressLine1
+
 AddressLine2
+
 State Zip
 
 **Phone number:** PhoneNumber
+
 **Billing period:** BillingPeriod
+
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditComplete.png" width="60%" height="60%">
 
