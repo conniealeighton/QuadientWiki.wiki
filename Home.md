@@ -417,7 +417,7 @@ Phew! You've now created your 'Calls' page with an overflow page. If you look at
 
 The PDF shows that when the recipient has internet only the first page of the internet displays the recipient and sender's address. Whereas when they have calls _and_ internet the first page of the internet bill has a layout is very similar to the call overflow layout.
 
-So we need 5 pages
+So we need 6 pages
 1) A call page
 2) A call overflow page
 
@@ -434,6 +434,10 @@ So we need 5 pages
 5) An overflow page for users that only subscribe to the internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnlyOverflow.png">
+
+6) An overflow page for users that subscribe to calls and internet
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsAndInternetOverflow.png">
 
 
 Make these final three pages yourself using the same methods we used to make the first two pages. Name these pages; CallsAndInternet, Internet1, InternetOverflow respectively.
@@ -582,6 +586,14 @@ Therefore we need 3 variables for the 'Next Page' tab. There should already be a
 
 The default should be empty, so if conditions 1 and 2 aren't met, it will default to condition 3.
 
-For one of the new variables select the condition 'Overflow', and select 'CallsOverflow' for the page. For the second new variable select 'CallsAndInternet', if the overflow condition is not met
+The conditions are always evaluated from the top to the bottom. Always check the sequence and if necessary use the arrow icons to modify it according to your needs. 
+
+For the first variable select the condition 'Overflow', this needs to be the first condition to be evaluated because if a page overflows then the next page _must_ be the overflow page.  Select 'CallsOverflow' for the 'Page' drop-down. 
+
+For the second new variable select 'CallsAndInternet' and set the page drop-down as 'CallsAndInternet'. 
+
+This means if it is false that there is an overflow and true that the user has CallsAndInternet then the next page will be the CallsAndInternet. 
+
+The final variable is the default which should be set to empty. This means that if there is neither an overflow, nor does the recipient have internet, there will be no next page.
 
 
