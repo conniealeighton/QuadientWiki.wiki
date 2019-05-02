@@ -417,27 +417,23 @@ Phew! You've now created your 'Calls' page with an overflow page. If you look at
 
 The PDF shows that when the recipient has internet only the first page of the internet displays the recipient and sender's address. Whereas when they have calls _and_ internet the first page of the internet bill has a layout is very similar to the call overflow layout.
 
-So we need 6 pages
+So we need 5 pages
 1) A call page
 2) A call overflow page
 
 **We did 1 and 2 together**
 
-3) A page for the internet for users that subscribe to both calls and internet
+3) A first page for the internet for users that subscribe to both calls and internet (this will also be its own overflow page)
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsAndInternet.png">
 
-4) A page for users that only subscribe to the internet
+4) A first page for users that only subscribe to the internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnly.png">
 
 5) An overflow page for users that only subscribe to the internet
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/InternetOnlyOverflow.png">
-
-6) An overflow page for users that subscribe to calls and internet
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsAndInternetOverflow.png">
 
 
 Make these final three pages yourself using the same methods we used to make the first two pages. Name these pages; CallsAndInternet, Internet1, InternetOverflow respectively.
@@ -595,5 +591,35 @@ For the second new variable select 'CallsAndInternet' and set the page drop-down
 This means if it is false that there is an overflow and true that the user has CallsAndInternet then the next page will be the CallsAndInternet. 
 
 The final variable is the default which should be set to empty. This means that if there is neither an overflow, nor does the recipient have internet, there will be no next page.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPageCompleted.png">
+
+Now lets set the next pages for the CallsOverflow:
+
+Similarly it needs 2 new variables created. 
+
+The first variable must be checked for is the overflow. If there is an overflow, the CallsOverflow page must overflow to itself. 
+
+The second variable must check if the recipient has CallsAndInternet, if they do the next page must be CallsAndInternet.
+
+The final, default, variable needs to be empty if neither of these variables are met.
+
+Try to do the remaining 3 pages yourself. If not don't worry, the answers are below...
+
+CallsAndInternet:
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowCallsAndInternet.png">
+
+Internet1: 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternet.png">
+
+InternetOverflow:
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternetOverflow.png">
+
+
+
+
 
 
