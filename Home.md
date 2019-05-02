@@ -55,6 +55,8 @@ There will be several types of record. You will recall the completed document ha
 
 Then select ‘Creates new key’, this is shown by the arrow in the below image
 
+**Note: You will see this icon pop up a lot when adding a new data**
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataInputPropertiesArrow.png" width="60%" height="60%">
 
 We will need three keys for our three data types. The data type is the first word on each line of text, notice every line begins with either ‘ID’, ‘Call’ or ‘Net’, this tells us the data type of each line. Select the key field size as 2. 
