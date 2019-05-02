@@ -606,15 +606,16 @@ The final, default, variable needs to be empty if neither of these variables are
 
 Try to do the remaining 3 pages yourself. If not don't worry, the answers are below...
 
-CallsAndInternet:
+
+**CallsAndInternet:**
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowCallsAndInternet.png">
 
-Internet1: 
+**Internet1: **
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternet.png">
 
-InternetOverflow:
+**InternetOverflow:**
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternetOverflow.png">
 
