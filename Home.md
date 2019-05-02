@@ -86,7 +86,7 @@ If you complete the data input by following the PDF your data should look like t
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValueRecordDefComplete.png" width="60%" height="60%">
 
-Great! Now the input module can understand our data. It is able to sort the data into record types and understand what each field in the record is referring to. For a more readable view of the data, select the ‘Data Structure’ tab.
+Great! Now the input module can understand our data. It is able to sort the data and understand what each field on every line is referring to. For a more readable view of the data, select the ‘Data Structure’ tab.
 
 ### Connecting the Layout
 
