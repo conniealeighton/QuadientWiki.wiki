@@ -568,7 +568,9 @@ The third condition, if neither of the others are met, should the next page defa
 Now let's look at the Next Page tab for the CallsOverflow page. Again this can have three conditions:
 
 A) Overflow to the next page. The overflow would overflow onto itself. 
+
 B) There are no more calls to print and the recipient has calls and internet so the next page would be CallsAndInternet
+
 C) There are no more pages to print and the next page would be empty.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPageOverflow.png">
