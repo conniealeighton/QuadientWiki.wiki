@@ -203,7 +203,8 @@ You can now paste the Clients address into this flow area. There are two differe
 * Font size ->10 
 
  Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
-Highlight the text you want to change and use the drop-down on the top of the page and select this font as shown below:
+Highlight the text you want to change and use the drop-down on the top of the page and select your new TextStyle:
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ChangeTextStyles.png" width="60%" height="60%">
 
 The second option is more time consuming, but is recommended as better practice. 
