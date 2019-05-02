@@ -547,16 +547,31 @@ else
 You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
 
 There are three possible scenarios, the recipient either:
-1) Has too many calls and needs the page to over flow to the CallsOverflow page
-2) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
-3) Have no more pages and this is the final page
+A) Has too many calls and needs the page to over flow to the CallsOverflow page
+B) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
+C) Have no more pages and this is the final page
 
-Therefore we need 3 variables for the 'Next Page' tab. There should already be a default variable, select the 'Creates a page condition' button to create 2 more.
+Therefore we need 3 variables for the 'Next Page' tab. There should already be a default variable, select the 'Creates a page condition' button in the bottom right corner of the layout properties and create 2 more variables.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPage.png">
 
+There should now be three variables as shown in the image above. Conditions are always evaluated from the top to the bottom. Always check the sequence and if necessary use the arrow icons on the bottom right of the Layout Properties to modify it according to your needs. 
 
-The default should be empty, so if conditions 1 and 2 aren't met, it will default to condition 3.
+We want to check if there's an overflow before we check if the recipient has calls and internet. This is because if there is an overflow the next page must be the overflow page and not the CallsAndInternet page. So our first condition should be 'Overflow' leading to 'CallsOverflow'.
+
+The second condition should be to check if the user has calls and internet. If this condition is met it the next page should be 'CallsAndInternet'.
+
+The third condition, if neither of the others are met, should the next page defaults to empty. There should be nothing else to print. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPageCompleted.png">
+
+Now let's look at the Next Page tab for the CallsOverflow page. Again this can have three conditions:
+
+A) Overflow to the next page. The overflow would overflow onto itself. 
+B) There are no more calls to print and the recipient has calls and internet so the next page would be CallsAndInternet
+C) There are no more pages to print and the next page would be empty.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPageOverflow.png">
 
 
 In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
