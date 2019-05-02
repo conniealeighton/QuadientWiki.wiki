@@ -39,9 +39,9 @@ Now double click the Data Input module to examine its properties.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataInputSettings.png" width="60%" height="60%">
 
-This is where we will import our data. Click the three dot icon to locate the data file. Select the ‘Telecom.txt’ file found in the ‘Quadient Training’ folder. We have now imported our data. 
+This is where we will import our data. Click the "..." icon to locate the data file. Select the ‘Telecom.txt’ file. We have now imported our data. 
 
-Now we must choose a ‘Root array name’, it is recommended you choose something that represents the data well. A good example might be ‘Telecom’ for a root array name. 
+Now we must choose a ‘Root array name’, I would recommend choosing something that represents the data well. A good example might be ‘Telecom’ for a root array name. 
 
 Finally we must choose a ‘File type’. For this data type we will choose ‘FixedLengthFields’. A fixed-length record is one in which every field has a fixed length. This will become more clear when we go onto the ‘Properties’ tab.
 
