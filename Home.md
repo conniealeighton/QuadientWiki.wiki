@@ -64,7 +64,7 @@ We will need three keys for our three data types.
 
 The first word on each line identifies which of the three data types it belongs to. Notice every line begins with either ‘ID’, ‘Call’ or ‘Net’. 
 
-Select the key field size as two, this means it will read the first two characters of every line and determine the data type from it. So it will read either; 'ID', 'Ca' or 'Ne' and the DataInput can now extrapolate data type of the line from that information.
+Enter the key field size as two, this means the DataInput will read the first two characters of every line and determine the data type from it. So it will read either; 'ID', 'Ca' or 'Ne' and the DataInput can now extrapolate data type of the line from this information.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValue.png" width="60%" height="60%">
 
