@@ -200,7 +200,7 @@ You can now paste the Clients address into this flow area. There are two differe
 2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose:
 * Font Name -> Arial
 * Subfamily -> Bold
-* Font size ->10 
+* Font size -> 10 
 
  Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
 Highlight the text you want to change and use the drop-down on the top of the page and select your new TextStyle:
