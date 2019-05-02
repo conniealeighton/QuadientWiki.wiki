@@ -120,9 +120,9 @@ To delete a flow area simply right click and select ‘delete’.
 
 If you look at the layout tree on the left of the window. Under ‘Pages’, then under ‘Page 1’ you will see the flow area you have created. If you click your flow area in the Layout Tree you will see the corresponding flow area highlight on the page.
 
-**If your struggling to select anything make sure the selection tool (the mouse icon) in the top left of the screen is selected.**
+**If you are struggling to select your flow make sure the selection tool (the mouse icon) in the top left of the screen is selected.**
 
-Select the flow area and you will see the position of your flow area display on the bottom left of the screen.
+Select the flow area in the Layout Tree and you will see the corresponding flow area display on your Layout
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png">
 
