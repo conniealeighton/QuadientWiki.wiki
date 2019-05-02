@@ -565,9 +565,13 @@ This should cover every scenario we would meet, but in case we are given data th
 
 ### Next Page 
 
-You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
+We still need to tell the layout when they should overflow to the overflow pages we made. 
 
-There are three possible scenarios, the recipient either:
+Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. 
+
+And under 'Type' choose 'Select by condition'.
+
+There are three possible conditions, the recipient either:
 1) Has too many calls and needs the page to over flow to the CallsOverflow page
 2) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
 3) Have no more pages and this is the final page
