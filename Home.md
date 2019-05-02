@@ -158,17 +158,17 @@ Our address flow, as shown on the PDF will need a grey fill style and rounded co
 
 To create a border in the Layout Tree right click on ‘BorderStyles’ and select ‘Insert Border Style’. You can rename this object, it will be used as a border for the address flow, so something similar to ‘AddressBorder’ would be a good fit for the name.
 
-Now we need to give our flow area this border style we are creating. Select the flow area for the address and go onto the ‘Border’ tab. Under the ‘Border Style’ drop down select the border style you just created. And as we want our border to fill the whole flow area, under the ‘Type’ drop down select ‘Full area’.
+Now we need to give our flow area this border style we are creating. Select the flow area for the address and go onto the ‘Border’ tab. Under the ‘Border Style’ drop-down select the border style you just created. And as we want our border to fill the whole flow area, under the ‘Type’ drop-down select ‘Full area’.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressBorder.png" width="60%" height="60%">
 
-On our newly created ‘AddressBorder’ we need to add the grey we just created to the border. Click the AddressBorder object open its layout properties and select the ‘Shading’ tab. In the tab, on the ‘Fill’ dropdown select the grey you just created. This means any flow area with the border style we are editing will be filled with the colour we just selected.  
+On our newly created ‘AddressBorder’ we need to add the grey we just created to the border. Click the AddressBorder object open its layout properties and select the ‘Shading’ tab. In the tab, on the ‘Fill’ drop-down select the grey you just created. This means any flow area with the border style we are editing will be filled with the colour we just selected.  
 
 Your page layout should now look like this: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SharpCorners.png" width="60%" height="60%">
 
-However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our ‘AddressBorder’ border style. In it’s layout properties select the ‘Lines/Corners’ tab under the ‘Corner’ dropdown select round. You may note this will round the corners of the flow area, but they look too round! Reduce the  ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
+However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our ‘AddressBorder’ border style. In it’s layout properties select the ‘Lines/Corners’ tab under the ‘Corner’ drop-down select round. You may note this will round the corners of the flow area, but they look too round! Reduce the  ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SoftCorners.png" width="60%" height="60%">
 
@@ -192,12 +192,12 @@ Let’s create a new flow area (refer to page 9 if you have forgotten how to do 
 
 You can now paste the Clients address into this flow area. There are two different ways you can edit the font. The font should be Arial Bold 10.
 
-1. You can edit the font using the dropdown in the top left of the page by highlighting the text and choosing the correct font style.
+1. You can edit the font using the drop-down in the top left of the page by highlighting the text and choosing the correct font style.
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
 
 2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose ‘Font Name’ as ‘Arial’, ‘Subfamily’ as ‘Bold’ and ‘Font size’ as ‘10’. 
  Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
-Highlight the text you want to change and use the dropdown on the top of the page and select this font as shown below:
+Highlight the text you want to change and use the drop-down on the top of the page and select this font as shown below:
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ChangeTextStyles.png" width="60%" height="60%">
 
 The second option is more time consuming, but is recommended as better practice. 
@@ -208,7 +208,7 @@ You must also try and space the text as shown in the BillingInformation PDF, one
 
 Remember the data we painstakingly organised earlier? Let’s use that data to print recipient’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
 
-Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this drop down (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
+Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this drop-down (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png" width="60%" height="60%">
 
@@ -358,13 +358,13 @@ Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, fo
 
 
 
-Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Creates a new Item' button and select 'Select by condition'.
+Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop-down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Creates a new Item' button and select 'Select by condition'.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
 
-This means that there are two rows inside the third row of the table that we can select conditions for. For the new RowSet we created under the 'RowSet ' drop down select the same RowSet that the default uses, then under its 'Variable' drop down select 'Overflow'.
+This means that there are two rows inside the third row of the table that we can select conditions for. For the new RowSet we created under the 'RowSet ' drop-down select the same RowSet that the default uses, then under its 'Variable' drop-down select 'Overflow'.
 
-The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop down. This means that the default will be that ‘Continues on the Next Page’ will not display as it is empty. 
+The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop-down. This means that the default will be that ‘Continues on the Next Page’ will not display as it is empty. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SelectByCondition.png">
 
@@ -404,12 +404,12 @@ Using the same method as we did for the address bar create a new border style gi
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign2.png">
 
-Click you new paragraph style and in the Layout Properties in the 'General' tab under the 'Alignment' drop down select 'Center'.
+Click you new paragraph style and in the Layout Properties in the 'General' tab under the 'Alignment' drop-down select 'Center'.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign3.png">
 
 
-Now Highlight your text and on the drop down in the toolbar select your new paragraph style.
+Now Highlight your text and on the drop-down in the toolbar select your new paragraph style.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
 
@@ -497,7 +497,7 @@ In the bottom right of the data transformer you will see a 'Creates an unlinked 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/UnlinkedField.png">
 
-Click this button and select 'string' on the drop down that will pop-up. Name your new field 'CallsOnly'. This field will be used to tell the layout that when this variable is true the person that the bill is being sent to is only being billed for calls (rather than internet or internet and calls). 
+Click this button and select 'string' on the drop-down that will pop-up. Name your new field 'CallsOnly'. This field will be used to tell the layout that when this variable is true the person that the bill is being sent to is only being billed for calls (rather than internet or internet and calls). 
 
 Make sure it looks like this with the new field in line with the ID variable: 
 
@@ -507,7 +507,7 @@ and not like this with the new field 'CallsOnly' above the ID variable
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataTransformerPropertiesWrong.png">
 
-For this new variable under the 'Field Converter' drop down select script. We will script some code that will tell the layout if the recipient of the letter subscribes to calls only. 
+For this new variable under the 'Field Converter' drop-down select script. We will script some code that will tell the layout if the recipient of the letter subscribes to calls only. 
 
 Under the default column click the '...' button
 
@@ -575,15 +575,15 @@ else
 
 Great! But the layout still doesn't know when to display which letters. 
 
-In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. We need to create three new conditions as well as the default.
+In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop-down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. We need to create three new conditions as well as the default.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageOrder.png">
 
 This allows us to choose variables and when these variables are met we can select which page that would direct us to. 
 
-For the first variable - the order doesn't matter - select 'CallsOnly'. If a recipient only receives bills for calls the first page of their letter should be 'Calls1'. So select this under the 'Page' drop down.
+For the first variable - the order doesn't matter - select 'CallsOnly'. If a recipient only receives bills for calls the first page of their letter should be 'Calls1'. So select this under the 'Page' drop-down.
 
-For the second variable select 'CallsAndInternet'. You will note of the PDF that recipients that are billed for calls and internet always see their calls bill first. Therefore under the pages drop down you should select 'Calls1' again.
+For the second variable select 'CallsAndInternet'. You will note of the PDF that recipients that are billed for calls and internet always see their calls bill first. Therefore under the pages drop-down you should select 'Calls1' again.
 
 The third variable should be 'InternetOnly'. For users with internet only the first page they should see is 'Internet1', so select this under the 'Page' drop-down.
 
