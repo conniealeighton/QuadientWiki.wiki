@@ -560,9 +560,7 @@ The third variable should be 'InternetOnly'. For users with internet only the fi
 
 This should cover every scenario we would meet, but in case we are given data that doesn't match any of these variables for the 'Default' select 'Empty'. This means if there is any wrong data it won't print any bizarre letters.
 
-
-Now we can have our pages display only if certain variables are met.
-
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageOrderComplete.png">
 
 
 ### Next Page 
