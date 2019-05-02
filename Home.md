@@ -544,6 +544,25 @@ else
 
 ### Page Logic
 
+Great! But the Layout still doesn't know what the page order should be, or when to display what pages. 
+
+In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. There should be 4 different page conditions. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageOrder.png">
+
+For the first variable - although the order doesn't matter - select 'CallsOnly'. We know that if there is a recipient that is only billed for calls the page we want them to be directed to is 'Calls1', so select this under the 'Page' drop down.
+
+For the second variable select 'CallsAndInternet'. You will see from the PDF that if a recipient is billed for calls and internet the first page we want them to see is the calls page. Therefore under 'Page' you should select 'Calls1' too.
+
+For the third variable select 'InternetOnly', for this billing type we want to go to 'Internet1'.
+
+If none of our conditions are met then the default will be empty. This means that is for any reason there is data that doesn't match our conditions it won't print something bizarre.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageOrderComplete.png">
+
+
+### Next Page
+
 You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
 
 There are three possible scenarios for the next page: 
@@ -595,7 +614,5 @@ InternetOverflow:
 
 
 
-In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
 
-Now we can have our pages display only if certain variables are met. Let's create one! 
 
