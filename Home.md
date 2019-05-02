@@ -213,7 +213,7 @@ You must also try and space the text as shown in the BillingInformation PDF, one
 
 ### Variables
 
-Remember the data we painstakingly organised earlier? Let’s use that data to print recipient’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
+Remember the data we organised earlier? Let’s use that data to print recipient’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
 
 Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’, then ‘ID’ and finally ‘Value’. You should see ‘Name’ in this drop-down (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
 
