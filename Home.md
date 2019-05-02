@@ -127,7 +127,7 @@ If you look at the layout tree on the left of the window. Under ‘Pages’, the
 
 If you select a flow area you can all see its position. This will display on the bottom left of the screen under 'Layout Properties'.
 
-The brief for this project states the document we create does not need to be pixel perfect, so you can use your own judgement as to the size and position of the address flow area. You can either drag the flow area in the correct position or you can select the x and y coordinates in the flow area position tab, shown in the image above. To bring up this tab you just need to select the flow area you want to edit on either the displayed page or in the layout tree.
+The brief for this project states the document we create does not need to be pixel perfect, so you can use your own judgement as to the size and position of the address flow area. You can either drag the flow area in the correct position or you can change the x and y coordinates in the Layout Properties.
 
 ### Address Fill Style
 
