@@ -190,14 +190,17 @@ You will see from the BillingInformation PDF the sender’s address is:
 E Company Los Angeles 
 1500 Sliver Valley Av. CA 41741
 
-Let’s create a new flow area (refer to page 9 if you have forgotten how to do this). This flow area will contain the sender’s address, so you can refer to the PDF to see where this should be.
+Let’s create a new flow area, this flow area will contain the sender’s address. You can refer to the PDF to see where this should be.
 
-You can now paste the Clients address into this flow area. There are two different ways you can edit the font. The font should be Arial Bold 10.
+You can now paste the Clients address into this flow area. There are two different ways you can edit the font (it should be Arial Bold 10):
 
-1. You can edit the font using the drop-down in the top left of the page by highlighting the text and choosing the correct font style.
+1. You can edit the font using the toolbar in the top left of the page by highlighting the text and choosing the correct font style from the drop-downs. 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
 
-2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose ‘Font Name’ as ‘Arial’, ‘Subfamily’ as ‘Bold’ and ‘Font size’ as ‘10’. 
+2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose:
+* Font Name -> Arial
+* Subfamily -> Bold
+* Font size ->10 
  Name your newly created text style something representative of its content e.g. ‘Arial Bold 10’.
 Highlight the text you want to change and use the drop-down on the top of the page and select this font as shown below:
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ChangeTextStyles.png" width="60%" height="60%">
