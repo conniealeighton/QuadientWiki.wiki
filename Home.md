@@ -19,22 +19,19 @@ Jesse only has bills for calls, whereas Robert is billed for both calls and inte
 
 ### Data
 
-In your Quadient Training folder you will see a ‘Telecom.txt’ text document. This will contain all the data we will need to look at for the document we will create.
+In the files you just downloaded you will see ‘Telecom.txt’ text document. This will contain all the telecom data for the recipients of the bill.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TelecomData.png" width="60%" height="60%">
 
-
-If you open the document you will see all the different customers and the calls and/or internet they are due to be billed for. This format is called fixed-length But this information is of no use to us in this format. Let’s begin by organising this data. 
+In this file you can see all the different customers and the calls and/or internet they are due to be billed for. This format is called fixed-length. However this information is of no use to us in this format. Let’s begin by organising this data. 
 
 ### Getting Started
 
 So we’ve seen what our ‘Client’ is looking for and we’ve looked at the data we’ll be using, time to open up our Inspire Designer.
 
-Let’s open up ‘Data Input’, you will see this in the Modules tree, the expandible list of all the available modules for any workflow.
+Opening Inspire Designer should automatically open up a new workflow. On the left of the page you should see a list of all the modules available. Select the 'Data Input' module at the top of the list and drag it onto the main workflow.
 
-Data Input reads data from flat types of data file (records that follow a uniform format. A file that is simple. A flat file can be a plain text file, or a binary file). 
-
-Double click or drag the Data Input onto the workflow.
+A Data Input module is used for reading data, great for our .txt file! 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataInput.png" width="60%" height="60%">
 
