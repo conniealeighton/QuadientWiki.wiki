@@ -544,6 +544,29 @@ else
 
 ### Page Logic
 
+Great! But the layout still doesn't know when to display which letters. 
+
+In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. We need to create three new conditions as well as the default.
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageOrder.png">
+
+This allows us to choose variables and when these variables are met we can select which page that would direct us to. 
+
+For the first variable - the order doesn't matter - select 'CallsOnly'. If a recipient only receives bills for calls the first page of their letter should be 'Calls1'. So select this under the 'Page' drop down.
+
+For the second variable select 'CallsAndInternet'. You will note of the PDF that recipients that are billed for calls and internet always see their calls bill first. Therefore under the pages drop down you should select 'Calls1' again.
+
+The third variable should be 'InternetOnly'. For users with internet only the first page they should see is 'Internet1', so select this under the 'Page' drop-down.
+
+This should cover every scenario we would meet, but in case we are given data that doesn't match any of these variables for the 'Default' select 'Empty'. This means if there is any wrong data it won't print any bizarre letters.
+
+
+Now we can have our pages display only if certain variables are met.
+
+
+
+### Next Page 
+
 You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
 
 There are three possible scenarios, the recipient either:
@@ -559,7 +582,4 @@ The default should be empty, so if conditions 1 and 2 aren't met, it will defaul
 
 For one of the new variables select the condition 'Overflow', and select 'CallsOverflow' for the page. For the second new variable select 'CallsAndInternet', if the overflow condition is not met
 
-In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
-
-Now we can have our pages display only if certain variables are met. Let's create one! 
 
