@@ -15,7 +15,7 @@ Take a look at the BillingInformation PDF file. This is the product we're hoping
 
 You will note that there are 4 different customers with individualised bills; Jesse Jameson, Robert Nelson, Ghandalf Smith, and Sandra Wilkinson. 
 
-Jesse only has bills for calls, whereas Robert is billed for both calls and internet connections, so we will have to be careful when we create this document to make sure that, for example, Jesse doesn't receive any pages with internet bills.
+Jesse only has bills for calls, whereas Robert is billed for both calls and internet connection, so we will have to be careful when we create this document to make sure that, for example, Jesse doesn't receive any pages with internet bills.
 
 ### Data
 
