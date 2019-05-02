@@ -74,7 +74,7 @@ Now let's look at all the fields inside the ID record, these can be seen in the 
 *  A call has a Number, Date, Time, Units and Price
 *  The net has a Date, Time, Data Size and Price
 
-Select the ID record type and click the ‘Creates a new field’ button on the bottom right of the Properties tab. Name this first field ID, it must have a start position (called ‘Offset’) of 3 and a size of 10, as shown on the Data structure description PDF we just opened.
+Select the ID record type and click the ‘Creates a new field’ button on the bottom right of the Properties tab. Name this first field ID, it must have a start position (called ‘Offset’) of 3 and a size of 10, as shown on the Data_Structure_Description.pdf we just opened.
 
 Looking at the PDF the second field is ‘Name’, so create another new field using the same button on the bottom left. Give this field an offset of 14 and a size of 16.
 
