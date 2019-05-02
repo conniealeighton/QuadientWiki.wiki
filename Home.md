@@ -62,7 +62,7 @@ Then select ‘Creates new key’, this is shown by the arrow in the below image
 
 We will need three keys for our three data types.
 
-This data, as is common, shows the data type is the first word on each line of text. Notice every line begins with either ‘ID’, ‘Call’ or ‘Net’, this tells us the data type of each line. Select the key field size as two, this means it will read the first two characters of every line and determine the data type from it. So it will read either; 'ID', 'Ca' or 'Ne' and know the data type of the line from that information.
+This data, as is common, shows the data type is the first word on each line of text. Notice every line begins with either ‘ID’, ‘Call’ or ‘Net’, this tells us the data type of each line. Select the key field size as two, this means it will read the first two characters of every line and determine the data type from it. So it will read either; 'ID', 'Ca' or 'Ne' and the DataInput can now extrapolate data type of the line from that information.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValue.png" width="60%" height="60%">
 
