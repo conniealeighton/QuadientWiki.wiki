@@ -144,7 +144,7 @@ G: 230
 B: 230
 
 
-You have now created a fill style with the correct shade of grey. Now you can create a border for the address flow, and fill it with our newly created color. It is recommended you always name everything in your layout tree an easily recognisable name. To rename an object press ‘F2’ and type in what you would like to rename your object, for example ‘grey’. 
+You have now created a fill style with the correct shade of grey. Now you can create a border for the address flow, and fill it with our newly created color. It is recommended you always name everything in your layout tree an easily recognisable name. To rename an object press F2 and type in what you would like to rename your object, for example ‘grey’. 
 
 ### Address BorderStyle
 
