@@ -131,7 +131,9 @@ The brief for this project states the document we create does not need to be pix
 
 ### Address Fill Style
 
-Now our flow area needs to be filled in the same grey as shown in the PDF we are trying to recreate. To create a colour, in the layout tree select ‘FillStyles’. Right click on fill styles and select ‘Insert Fill Style’. Select your newly created fill style and select its type as ‘color’. Under the ‘Color’ heading select the dropdown and choose ‘Create New Color’. This will display a colour wheel. For the correct shade of grey choose:
+Now our flow area needs to be the same grey as shown in the PDF we are trying to recreate. To create a colour, in the layout tree find ‘FillStyles’, right click and select ‘Insert Fill Style’. 
+
+Select your newly created fill style to bring up the Layout Properties in the bottom left. Under the 'Type' drop-down select ‘color’. This will bring up a new ‘Color’ drop-down, select ‘Create New Color’. This will display a colour wheel. For the correct shade of grey choose:
 
 R: 230
 
