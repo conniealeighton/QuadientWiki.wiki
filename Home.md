@@ -90,9 +90,9 @@ Great! Now the input module can understand our data. It is able to sort the data
 
 ### Connecting the Layout
 
-Now we need to create the layout of the document. Once again we need to go into the Module tree, and under ‘Design Inputs’ select Layout and drag it onto the workflow.
+Now we need to create the layout of the letter. Once again we need to look the modules on the left and under ‘Design Inputs’ select 'Layout' and drag it onto the workflow.
 
-Now select the node on the Data Input module and connect it to the left node on the Layout module as shown below.
+Now select the node on the Data Input module and connect it to Layout module as shown below.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConnectingLayout.png" width="60%" height="60%">
 
@@ -104,8 +104,9 @@ Let’s try and create the header as shown on the top of every page of the Billi
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/HeaderComplete.png" width="60%" height="60%">
 
-Double click on the Layout module to look at the current layout of the document. At the moment it is blank, but we can fix that!
-Firstly we need to create a Flow Area, flow areas are intended to contain text flows and objects related to that flow.
+Double click on the Layout module to look at the current layout of the document. At the moment it is blank, but not for long!
+
+Firstly we need to create a Flow Area. Flow areas contain text flows and objects related to that flow. It is basically a container for specific pieces of content e.g. you would have a flow area for the logo, one for the header etc.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaTool.png" width="60%" height="60%">
 
