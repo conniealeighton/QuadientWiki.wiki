@@ -124,7 +124,7 @@ If you look at the layout tree on the left of the window. Under ‘Pages’, the
 
 Select the flow area and you will see the position of your flow area display on the bottom left of the screen.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaCorrespond.png">
 
 The brief for this project states the document we create does not need to be pixel perfect, so you can use your own judgement as to the size and position of the address flow area. You can either drag the flow area in the correct position or you can select the x and y coordinates in the flow area position tab, shown in the image above. To bring up this tab you just need to select the flow area you want to edit on either the displayed page or in the layout tree.
 
