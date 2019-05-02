@@ -8,6 +8,8 @@ Use the following link to download all the files you need to follow this page.
 
 [Follow this link](https://drive.google.com/drive/folders/1Duvoo1wXVh1PLC52FAeP-Rv1huNZ8R0h?usp=sharing)
 
+Take a look at the BillingInformation PDF. This is the product we're hoping to create: 
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FinishedProduct.png" width="60%" height="60%">
 
 You will note that there are 4 different customers with individualised bills; Jesse Jameson, Robert Nelson, Ghandalf Smith, and Sandra Wilkinson. Jesse only has bills for calls, whereas Robert is billed for both calls and internet connections, so we will have to be careful when we create this document to make sure each person only sees headings for bills they are subscribed to.
