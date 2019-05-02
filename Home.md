@@ -607,8 +607,6 @@ The final, default, variable needs to be empty if neither of these variables are
 Try to do the remaining 3 pages yourself. If not don't worry, the answers are below...
 
 
-
-
 **CallsAndInternet:**
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowCallsAndInternet.png">
@@ -621,8 +619,11 @@ Try to do the remaining 3 pages yourself. If not don't worry, the answers are be
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternetOverflow.png">
 
+Great! You now how a working letter! 
 
+**Tiding up**
 
+Last step, lets look at ways to neaten up our letters and make sure they all look the same. 
 
 
 
