@@ -558,9 +558,9 @@ Therefore we need 3 variables for the 'Next Page' tab. There should already be a
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPage.png">
 
-There should now be three variables as shown in the image above. Conditions are always evaluated from the top to the bottom. Always check the sequence and if necessary use the arrow icons on the bottom right of the Layout Properties to modify it according to your needs. 
+You should now have three variables, as shown in the image above. Conditions are always evaluated from the top to the bottom. Always check the sequence and if necessary use the arrow icons on the bottom right of the Layout Properties to modify it according to the needs of the letter.
 
-We want to check if there's an overflow before we check if the recipient has calls and internet. This is because if there is an overflow the next page must be the overflow page and not the CallsAndInternet page. So our first condition should be 'Overflow' leading to 'CallsOverflow'.
+First we want to check if there's an overflow, before we check if the recipient has calls and internet. This is because if there is an overflow the next page must be the overflow page and not the CallsAndInternet page. So our first condition should be 'Overflow' leading to the 'CallsOverflow' page.
 
 The second condition should be to check if the user has calls and internet. If this condition is met it the next page should be 'CallsAndInternet'.
 
@@ -570,13 +570,29 @@ The third condition, if neither of the others are met, should the next page defa
 
 Now let's look at the Next Page tab for the CallsOverflow page. Again this can have three conditions:
 
-A) Overflow to the next page. The overflow would overflow onto itself. 
+A) Overflow to the next page. The overflow would overflow onto itself 'CallsOverflow'. 
 
-B) There are no more calls to print and the recipient has calls and internet so the next page would be CallsAndInternet
+B) If there are no more calls to print and the recipient has calls and internet so the next page would be CallsAndInternet
 
 C) There are no more pages to print and the next page would be empty.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/NextPageOverflow.png">
+
+Try and create the 'Next Page' condition for your other pages. Consider the different next pages there could be, and the order you want to evaluate the conditions. If you're unsure the answers are below.
+
+CallsAndInternet: 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowCallsAndInternet.png">
+
+
+Internet1:
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternet.png">
+
+InternetOverflow: 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverflowInternetOverflow.png">
+
 
 
 In the Layout Tree select 'Pages' and on the 'General' tab for 'Page order' you will see it is simple, this means the pages will display in the order they are created. For this drop down select 'Variable selection'. Click the 'creates new page condition' button in the bottom right corner of Layout Properties. 
