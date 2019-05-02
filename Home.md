@@ -110,7 +110,9 @@ Firstly we need to create a Flow Area a flow area is basically a container for s
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FlowAreaTool.png" width="60%" height="60%">
 
-The flow area tool is the second icon in the toolbox. Select the flow area tool and draw a flow area by dragging your mouse across the page in the layout. Try to look at the above image of the header and create the flow area in the same position as the address box. Don’t worry if it isn’t just right, flow areas are easy to move. You should now have a box with a blue outline on your page.
+The flow area tool is the second icon in the toolbox on the left of the Layout. Select the flow area tool and draw a flow area by dragging your mouse across the page in the layout. Try to look at the above image of the header and create the flow area in the same position as the address box. Don’t worry if it isn’t just right, flow areas are easy to move. 
+
+You should now have a box with a blue outline on your page.
 
 To delete a flow area simply right click and select ‘delete’.
 
