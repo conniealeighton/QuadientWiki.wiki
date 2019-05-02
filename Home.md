@@ -4,7 +4,7 @@ This page will explore different ways of following a specification to build a pr
 
 The page has been written to be followed along with, so I would recommend you download this following file and follow along with the instructions.
 
-[Click Here to Download](https://github.com/conniealeighton/QuadientWiki/tree/master/LetterFiles)
+[Click Here to Download](https://drive.google.com/drive/u/0/folders/1Duvoo1wXVh1PLC52FAeP-Rv1huNZ8R0h)
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/FinishedProduct.png" width="60%" height="60%">
 
