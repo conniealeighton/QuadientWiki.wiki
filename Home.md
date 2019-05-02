@@ -78,9 +78,11 @@ Select the ID record type and click the ‘Creates a new field’ button on the 
 
 Looking at the PDF the second field is ‘Name’, so create another new field using the same button on the bottom left. Give this field an offset of 14 and a size of 16.
 
+This is what your tab should look like so far. 
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValueRecordDef.png" width="60%" height="60%">
 
-This is what your tab should look like so far. If you complete the data input by following the PDF your data should look like the following: 
+If you complete the data input by following the PDF your data should look like the following: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValueRecordDefComplete.png" width="60%" height="60%">
 
