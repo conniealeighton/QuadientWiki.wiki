@@ -547,6 +547,7 @@ else
 You should have created 5 pages by now, but we still need to tell the layout when they should overflow to the overflow pages we made. Select the 'Calls1' page, and in its Layout Properties go to the 'Next Page' tab. And under type choose 'Select by condition'.
 
 There are three possible scenarios, the recipient either:
+
 A) Has too many calls and needs the page to over flow to the CallsOverflow page
 
 B) The page doesn't need to overflow, but they also have internet, so the next page needs to be Internet1
