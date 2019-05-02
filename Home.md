@@ -68,7 +68,11 @@ Enter the key field size as two, this means the DataInput will read the first tw
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValue.png" width="60%" height="60%">
 
-Now let's look at all the fields inside the ID record, these can be seen in the ‘Data_Structure_Description.pdf’ you downloaded earlier. You can see that an ID has a Name, Street, City etc. A call has a Number, Date, Time etc. And the net has Date, Time, Data, Size etc.
+Now let's look at all the fields inside the ID record, these can be seen in the ‘Data_Structure_Description.pdf’ you downloaded earlier. You can see that:
+
+*  An ID has an ID, Name, Street, City, ZIP, Period, Calls Count, Calls Price, Net Count, Net Price
+*  A call has a Number, Date, Time, Units and Price
+*  The net has a Date, Time, Data Size and Price
 
 Select the ID record type and click the ‘Creates a new field’ button on the bottom right of the Properties tab. Name this first field ID, it must have a start position (called ‘Offset’) of 3 and a size of 10, as shown on the Data structure description PDF we just opened.
 
