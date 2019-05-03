@@ -2,7 +2,7 @@ This page will explore different ways of following a specification to build a pr
 
 ## Chapters
 
-1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#ioduction)
+1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#introduction)
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
 3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
 4. [Flow Areas](https://github.com/conniealeighton/QuadientWiki/wiki#flow-areas)
