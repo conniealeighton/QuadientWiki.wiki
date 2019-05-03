@@ -8,7 +8,7 @@ ntr
 4. [Flow Areas](https://github.com/conniealeighton/QuadientWiki/wiki#flow-areas)
 5. [Styling](https://github.com/conniealeighton/QuadientWiki/wiki#styling)
 6. [Page Number](https://github.com/conniealeighton/QuadientWiki/wiki#page-number)
-7. 
+7. [Creating A Table](https://github.com/conniealeighton/QuadientWiki/wiki#creating-a-table)
 
 ## Introduction
 
@@ -353,7 +353,9 @@ Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganise
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Naming.png" width="20%" height="20%">
 
 
-**Remember highlight an object and press F2 to rename it**
+**Note: Remember to highlight an object and press F2 to rename it**
+
+### Overflow
 
 Great! But try pressing F6 to proof the document…
 The problem is if there are too many call records to fit they cut off, we need to create a second page for the overflow. 
