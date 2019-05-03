@@ -12,6 +12,8 @@ This page will explore different ways of following a specification to build a pr
 8. [Overflow](https://github.com/conniealeighton/QuadientWiki/wiki#overflow)
 9. [Further Styling](https://github.com/conniealeighton/QuadientWiki/wiki#further-styling)
 10. [Further Pages](https://github.com/conniealeighton/QuadientWiki/wiki#further-pages)
+11. [Data Transformer](https://github.com/conniealeighton/QuadientWiki/wiki#data-transformer)
+12. 
 
 ## Introduction
 
@@ -513,8 +515,6 @@ Hint the
 
 ## Data Transformer
 
-Now we need to add some page logic.
-
 If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who subscribes to internet only and has no need for a 'calls' page in her letter.
 
 **Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
@@ -609,7 +609,7 @@ else
 
 
 
-### Page Logic
+## Page Logic
 
 Great! But the layout still doesn't know when to display which letters. 
 
