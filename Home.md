@@ -112,7 +112,7 @@ Let’s try and create the header as shown on the top of every page of the Billi
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/HeaderComplete.png" width="60%" height="60%">
 
-### Layout Module
+## Flow Areas
 
 Double click on the Layout module to look at the current layout of the document. At the moment it is blank, but not for long!
 
