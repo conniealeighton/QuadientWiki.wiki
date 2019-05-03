@@ -422,7 +422,7 @@ You will note that the Footer and the Last Footer automatically have the multipl
 
 Now we can see that the footer (RowSet 6) will display on every page as the footer and the last footer (RowSet 7) will display only as the final footer. We have changed the footers from multiple rows to specific RowSets.
 
-### Table Border Style 
+## Further Styling
 
 Using the same method as we did for the address bar create a new border style giving the table the same grey fill and rounded corners.
 
