@@ -3,7 +3,7 @@ This page will explore different ways of following a specification to build a pr
 ## Chapters
 
 1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#introduction)
-2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#data)
+2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
 
 ## Introduction
 
@@ -22,7 +22,9 @@ You will note that there are 4 different customers with individualised bills; Je
 
 Jesse only has bills for calls, whereas Robert is billed for both calls and internet connection, so we will have to be careful when we create this document to make sure that, for example, Jesse doesn't receive any pages with internet bills.
 
-### Reading the Data
+### Handling Fixed Length Data
+
+## Reading the Data
 
 In the files you just downloaded you will see ‘Telecom.txt’ text document. This will contain all the telecom data for the recipients of the bill.
 
@@ -103,7 +105,7 @@ Now select the node on the Data Input module and connect it to Layout module as 
 
 Now the DataInput is connected to the Layout so the Layout can access the data we have just inputted. 
 
-### Layout
+## Layout
 
 Let’s try and create the header as shown on the top of every page of the BillingInformation PDF we’re recreating 
 
