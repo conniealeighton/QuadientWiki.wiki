@@ -219,7 +219,7 @@ You can now paste the Clients address into this flow area. There are two differe
 1. You can edit the font using the toolbar in the top left of the page by highlighting the text and choosing the correct font style from the drop-downs. 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
 
-2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style and choose:
+2. In the Layout Tree right click ‘Text Style’ and select ‘Insert Text Style’. Select your newly created text style in the 'General' layout properties choose:
 * Font Name -> Arial
 * Subfamily -> Bold
 * Font size -> 10 
@@ -237,7 +237,9 @@ You must also try and space the text as shown in the BillingInformation PDF, one
 
 Remember the data we organised earlier? Let’s use that data to print recipient’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
 
-Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’ -> ‘ID’ -> ‘Value’. You should see ‘Name’ in this drop-down (if you do not see this variable refer back to page 2, where we began to organise our data and see if there is anything you missed). Drag ‘Name’ onto the address flow area.
+Looking at the PDF the first line of the address is the name. We can find the name variable in the Layout Tree. Expand ‘Data’ -> ‘ID’ -> ‘Value’. You should see ‘Name’ in this drop-down (if you do not see this variable refer back to [here](https://github.com/conniealeighton/QuadientWiki/wiki#handling-fixed-length-data) where we began to organise our data and see if there is anything you missed). 
+
+Drag ‘Name’ onto the address flow area.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png" width="60%" height="60%">
 
