@@ -1,8 +1,8 @@
 This page will explore different ways of following a specification to build a product, it will look at tips and tricks for using Quadient Inspire and complete one of the Assessments Quadient assigns in their ‘Inspire Designer Basic’ qualification.
 
 ## Chapters
-
-1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#introduction)
+ntr
+1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#ioduction)
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
 3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
 4. [Flow Areas](https://github.com/conniealeighton/QuadientWiki/wiki#flow-areas)
@@ -266,12 +266,13 @@ The first page we create will display all the calls.
 
 Create the 'Calls' heading in Arial Bold 16, use the PDF for reference for the placement of this header. 
 ![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsHeader.png)
-### Page Number
+
+## Page Number
 
 On the bottom of each page on the PDF is a page number. To create the page number create a flow area on the bottom of the page. For the correct page counter variables go into Data and then System Variables. You will see the variable ‘Page Counter’ which displays the page number. You will also see the variable ‘PagesPerRecord’ this displays how many pages on each record.  Into your new flow area drag Page Counter then write ‘of’ and then drag ‘PagesPerRecord’. It should look like this: 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageNumber.png" width="20%" height="20%">
 
-### Creating the Table
+## Creating the Table
 
 Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. The table needs to span most of the page as it does in the PDF, I would recommend about 195mm for the height. Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
 
