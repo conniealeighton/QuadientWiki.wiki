@@ -452,7 +452,7 @@ If you find you text is squashed in a cell, double click the cell and press ctrl
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize.png">
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize2.png">
 
-We're nearly there! But the size of the rows isn't quite right, use the same method of clicking inside a cell and pressing ctrl to resize the cell height. You can press F6 and compare to the PDF until you find a height that looks correct and prints the same amount of call records per page as displayed on the PDF. Look at the size and position of all your flow areas and try to edit them to look as similar to the PDF as possible. 
+We're nearly there! But the size of the rows aren't quite right, use the same method of clicking inside a cell and pressing ctrl to resize the cell height. You can press F6 and compare to the PDF until you find a height that looks correct and prints the same amount of call records per page as displayed on the PDF. Look at the size and position of all your flow areas and try to edit them to look as similar to the PDF as possible. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableStyled.png">
 
