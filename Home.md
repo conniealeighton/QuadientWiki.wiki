@@ -212,7 +212,7 @@ You will see from the BillingInformation PDF the sender’s address is:
 E Company Los Angeles 
 1500 Sliver Valley Av. CA 41741
 
-Let’s create a new flow area, this flow area will contain the sender’s address. You can refer to the PDF to see where this should be.
+Let’s create a new flow area, this flow area will contain the sender’s address. You can refer to the PDF as to the position of the address.
 
 You can now paste the Clients address into this flow area. There are two different ways you can edit the font (it should be Arial Bold 10):
 
