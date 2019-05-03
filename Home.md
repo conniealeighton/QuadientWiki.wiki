@@ -1,5 +1,10 @@
 This page will explore different ways of following a specification to build a product, it will look at tips and tricks for using Quadient Inspire and complete one of the Assessments Quadient assigns in their ‘Inspire Designer Basic’ qualification.
 
+## Chapters
+
+1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#telecom-letter)
+2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#data)
+
 ## Telecom letter
 
 The wiki page has been written as a document to be followed along with rather than read as a stand-alone page. I would therefore recommend you download the following file and follow along and create this letter with me.
