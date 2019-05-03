@@ -11,6 +11,7 @@ This page will explore different ways of following a specification to build a pr
 7. [Creating A Table](https://github.com/conniealeighton/QuadientWiki/wiki#creating-a-table)
 8. [Overflow](https://github.com/conniealeighton/QuadientWiki/wiki#overflow)
 9. [Further Styling](https://github.com/conniealeighton/QuadientWiki/wiki#further-styling)
+10. [Further Pages](https://github.com/conniealeighton/QuadientWiki/wiki#further-pages)
 
 ## Introduction
 
@@ -510,9 +511,9 @@ Remember to use the overflow tool so that the pages overflow correctly.
 
 Hint the  
 
-### Data Transformer
+## Data Transformer
 
-Phew, we've nearly finished! We just need to add some page logic.
+Now we need to add some page logic.
 
 If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who subscribes to internet only and has no need for a 'calls' page in her letter.
 
