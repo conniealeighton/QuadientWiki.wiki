@@ -14,7 +14,7 @@ This page will explore different ways of following a specification to build a pr
 10. [Further Pages](https://github.com/conniealeighton/QuadientWiki/wiki#further-pages)
 11. [Data Transformer](https://github.com/conniealeighton/QuadientWiki/wiki#data-transformer)
 12. [Page Logic](https://github.com/conniealeighton/QuadientWiki/wiki#page-logic)
-13. 
+13. [Tiding Up](https://github.com/conniealeighton/QuadientWiki/wiki#tiding-up)
 
 ## Introduction
 
