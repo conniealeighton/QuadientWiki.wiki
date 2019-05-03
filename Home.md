@@ -100,7 +100,7 @@ This is what your tab should look like so far.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValueRecordDef.png" width="60%" height="60%">
 
-If you complete the data input by following the PDF your data should look like the following: 
+If you complete the data input by following the PDF your data should look like this: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/KeyValueRecordDefComplete.png" width="60%" height="60%">
 
@@ -192,7 +192,7 @@ Your flow area should now look like this:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SharpCorners.png" width="60%" height="60%">
 
-However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our AddressBorder. In the AdressBorder Layout Properties select the ‘Lines/Corners’ tab and under the ‘Corner’ drop-down select round. You can see this will round the corners of the flow area, but they look too round! Reduce the ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like the following:
+However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our AddressBorder. In the AdressBorder Layout Properties select the ‘Lines/Corners’ tab and under the ‘Corner’ drop-down select round. You can see this will round the corners of the flow area, but they look too round! Reduce the ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your page layout should now look like this:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SoftCorners.png" width="60%" height="60%">
 
