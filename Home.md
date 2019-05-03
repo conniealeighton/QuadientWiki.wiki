@@ -268,7 +268,7 @@ But this still isn’t quite right. All the variables should be Arial Bold 10, a
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditBold.png" width="60%" height="60%">
 
-The address flow area still needs a margin, you will see on the BillingInformation PDF the address text is more central. Let’s go back to our AddressBorder in the BorderStyles of the layout tree. 
+The address flow area still needs a margin, you will see on the BillingInformation PDF the recipients address is more central to the flow area. Let’s go back to our AddressBorder in the BorderStyles of the layout tree. 
 In the AddressBorder layout properties select the 'Margins' tab. Set the left margin to 15mm and the top margin as 6mm. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png">
