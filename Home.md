@@ -243,7 +243,7 @@ Looking at the PDF the first line of the address is the name. We can find the na
 
 Drag ‘Name’ onto the address flow area.
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png" width="60%" height="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditName.png">
 
 Name
 
