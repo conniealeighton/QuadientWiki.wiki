@@ -368,7 +368,7 @@ Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganise
 ## Overflow
 
 Great! But try pressing F6 to proof the document…
-The problem is if there are too many call records to fit they cut off, we need to create a second page for the overflow. 
+The problem is if there are too many call records to fit, they cut off. We need to create a second page for the overflow. 
 
 Right click ‘Pages’ in the layout tree and select ‘Add New Page’. This new page will be for our call overflow. Rename ‘Page 1’ as ‘Calls1’ and ‘Page 2’ as ‘CallsOverflow’.
 
