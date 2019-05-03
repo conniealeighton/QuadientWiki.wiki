@@ -22,9 +22,9 @@ You will note that there are 4 different customers with individualised bills; Je
 
 Jesse only has bills for calls, whereas Robert is billed for both calls and internet connection, so we will have to be careful when we create this document to make sure that, for example, Jesse doesn't receive any pages with internet bills.
 
-### Handling Fixed Length Data
+## Handling Fixed Length Data
 
-## Reading the Data
+### Reading the Data
 
 In the files you just downloaded you will see ‘Telecom.txt’ text document. This will contain all the telecom data for the recipients of the bill.
 
