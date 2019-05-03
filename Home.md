@@ -248,7 +248,9 @@ In the AddressBorder layout properties select the 'Margins' tab. Set the left ma
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Measurements.png">
 
 ### Header
-The first page we create will display all the calls. Create a header for the calls in Arial Bold 16, use the PDF for reference for the placement of this header. 
+The first page we create will display all the calls. 
+
+Create the 'Calls' heading in Arial Bold 16, use the PDF for reference for the placement of this header. 
 ![](https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CallsHeader.png)
 ### Page Number
 
