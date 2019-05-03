@@ -10,6 +10,7 @@ This page will explore different ways of following a specification to build a pr
 6. [Page Number](https://github.com/conniealeighton/QuadientWiki/wiki#page-number)
 7. [Creating A Table](https://github.com/conniealeighton/QuadientWiki/wiki#creating-a-table)
 8. [Overflow](https://github.com/conniealeighton/QuadientWiki/wiki#overflow)
+9. [Further Styling](https://github.com/conniealeighton/QuadientWiki/wiki#further-styling)
 
 ## Introduction
 
@@ -424,6 +425,8 @@ Now we can see that the footer (RowSet 6) will display on every page as the foot
 
 ## Further Styling
 
+Now we've created our table we need to style it.
+
 Using the same method as we did for the address bar create a new border style giving the table the same grey fill and rounded corners.
 
 * Your table header should be Arial Bold 11. 
@@ -470,7 +473,7 @@ Create a final paragraph style, right aligned with a 2mm right indent.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DateInLine.png">
 
-### Other Pages
+## Further Pages
 
 Phew! You've now created your 'Calls' page with an overflow page. If you look at the PDF you will see this letter can have 3 different variants:
 
