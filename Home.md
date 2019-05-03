@@ -336,7 +336,7 @@ Drag each variable in the value folder below its respective heading.
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/TableNoStyle.png">
 
 
-If you look at the BillingInformation PDF you will notice any page with an overflow onto the next page has ‘Continues on the Next Page’ across one long column, so it doesn’t need all 5 columns. You can merge columns by highlighting them right clicking and selecting ‘merge cells’
+If you look at the BillingInformation PDF you will notice any page with an overflow onto the next page has ‘Continues on the Next Page’ across one long column, so it doesn’t need all 5 columns. You can merge columns by highlighting them, right clicking and selecting ‘merge cells’
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/MergeCells.png" width="60%" height="60%">
 
