@@ -76,7 +76,7 @@ Then select ‘Creates new key’, this is shown by the arrow in the below image
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/DataInputPropertiesArrow.png" width="60%" height="60%">
 
-**Note: You will see this icon pop up a lot when adding a new data**
+**Note: You will see this 'create new' icon pop up a lot when adding a new data**
 
 We will need three keys for our three data types.
 
