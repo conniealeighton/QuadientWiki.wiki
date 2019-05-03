@@ -238,7 +238,7 @@ Now if you press F6, this will show a proof of all the letters we have. You can 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png" width="60%" >
 
-But this still isn’t quite right, the font should be Arial Bold 10 for the text in bold and Arial 10 regular for the text that isn’t boldened - for a reminder of how to make text bold go to the 'Sender's Address' chapter.
+But this still isn’t quite right. All the variables should be Arial Bold 10, and the plain text should be Arial 10 regular. Change the font to look like the image below: 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditBold.png" width="60%" height="60%">
 
