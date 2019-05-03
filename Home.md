@@ -512,17 +512,18 @@ Remember to use the overflow tool so that the pages overflow correctly.
 
 **Hint: CallsAndInternet will overflow to itself, just double click the overflow tool on the table **
 
-Hint the  
 
 ## Data Transformer
 
 If you press F6 to proof the document you may note that the table for 'Calls' displays for everyone, even Sandra Wilkinson who subscribes to internet only and has no need for a 'calls' page in her letter.
 
-**Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
-
 We need a way to tell the layout who needs which letter, so people don't receive letters with a heading and an empty table for a service they don't use.
 
 For this we need the DataTransformer. This is a module that allows us to edit pre-existing data, for example later we will be editing the date format. But for now we will be using it to script new variables for the data.
+
+**Note: if the positioning of your flow areas/table doesn't look quite right, don't worry, I'll go over some tips and tricks at the end of this document to tidy it up.**
+
+
 
 Go back onto your main workflow and in the modules find the DataTransformer and connect it between the data input and the Layout (you will need to right click on the connection between the DataInput and Layout and select 'Disconnect').
 
@@ -607,6 +608,7 @@ else
       return false;
    }
 ```
+
 
 
 
