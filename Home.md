@@ -69,7 +69,7 @@ Finally we must choose a ‘File type’. For this data type we will choose ‘F
 
 The above image shows the ‘properties’ tab of a fixed length record.
 
-There will be several types of record. You may have noticed the PDF had three kinds of data, the details of the recipient, the calls and the internet data. Therefore you must select ‘Multiple record types’. 
+There will be several types of record. You may have noticed the PDF had three kinds of data; the details of the recipient, the calls and the internet data. Therefore you must select ‘Multiple record types’. 
 
 Then select ‘Creates new key’, this is shown by the arrow in the below image
 
