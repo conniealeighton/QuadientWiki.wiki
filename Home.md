@@ -4,6 +4,7 @@ This page will explore different ways of following a specification to build a pr
 
 1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#introduction)
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
+3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
 
 ## Introduction
 
@@ -106,8 +107,6 @@ Now select the node on the Data Input module and connect it to Layout module as 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConnectingLayout.png" width="60%" height="60%">
 
 Now the DataInput is connected to the Layout so the Layout can access the data we have just inputted. 
-
-## Layout
 
 Let’s try and create the header as shown on the top of every page of the BillingInformation PDF we’re recreating 
 
