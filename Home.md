@@ -2,10 +2,10 @@ This page will explore different ways of following a specification to build a pr
 
 ## Chapters
 
-1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#telecom-letter)
+1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#introduction)
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#data)
 
-## Telecom letter
+## Introduction
 
 The wiki page has been written as a document to be followed along with rather than read as a stand-alone page. I would therefore recommend you download the following file and follow along and create this letter with me.
 
@@ -22,7 +22,7 @@ You will note that there are 4 different customers with individualised bills; Je
 
 Jesse only has bills for calls, whereas Robert is billed for both calls and internet connection, so we will have to be careful when we create this document to make sure that, for example, Jesse doesn't receive any pages with internet bills.
 
-### Data
+### Reading the Data
 
 In the files you just downloaded you will see ‘Telecom.txt’ text document. This will contain all the telecom data for the recipients of the bill.
 
