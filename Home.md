@@ -201,7 +201,7 @@ If we have several flow areas using, for example, the grey we created, and our c
 
 ### Logo
 
-Now let’s add the logo you will see in the top left of the first page of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will see this logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
+Now let’s add the logo you will see in the top left of the first page of the completed PDF. This logo has been included in the QuadientTraining file. In the Layout Tree right click on ‘Images’ and select ‘Insert Image’ and find the ‘Logo.jpg’. You will now see the logo added under the ‘Images’ heading, you can now drag it onto the page into the appropriate place judging from the PDF. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%">
 
