@@ -235,6 +235,7 @@ State Zip
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/AddressEditComplete.png" width="60%" height="60%"> 
 
 Now if you press F6, this will show a proof of all the letters we have. You can use the arrow buttons to go through the different pages. 
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png" width="60%" >
 
 But this still isn’t quite right, the font should be Arial Bold 10 for the text in bold and Arial 10 regular for the text that isn’t boldened - for a reminder of how to make text bold go to the 'Sender's Address' chapter.
