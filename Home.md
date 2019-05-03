@@ -7,6 +7,8 @@ ntr
 3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
 4. [Flow Areas](https://github.com/conniealeighton/QuadientWiki/wiki#flow-areas)
 5. [Styling](https://github.com/conniealeighton/QuadientWiki/wiki#styling)
+6. [Page Number](https://github.com/conniealeighton/QuadientWiki/wiki#page-number)
+7. 
 
 ## Introduction
 
@@ -272,7 +274,7 @@ Create the 'Calls' heading in Arial Bold 16, use the PDF for reference for the p
 On the bottom of each page on the PDF is a page number. To create the page number create a flow area on the bottom of the page. For the correct page counter variables go into Data and then System Variables. You will see the variable ‘Page Counter’ which displays the page number. You will also see the variable ‘PagesPerRecord’ this displays how many pages on each record.  Into your new flow area drag Page Counter then write ‘of’ and then drag ‘PagesPerRecord’. It should look like this: 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/PageNumber.png" width="20%" height="20%">
 
-## Creating the Table
+## Creating A Table
 
 Firstly create a flow area, it needs to be wide enough for all the headings. In the Layout properties of the new flow area ensure the width under the ‘Size’ heading is at least 190mm. The table needs to span most of the page as it does in the PDF, I would recommend about 195mm for the height. Double click the flow area so it turns pink and right click inside the flow area, select ‘Insert Table…’
 
