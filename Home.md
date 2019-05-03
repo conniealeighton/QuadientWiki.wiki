@@ -95,6 +95,8 @@ If you complete the data input by following the PDF your data should look like t
 
 Great! Now the input module can understand our data. It is able to sort the data and understand what each field on every line is referring to. For a more readable view of the data, select the ‘Data Structure’ tab.
 
+## Layout
+
 ### Connecting the Layout
 
 Now we need to create the layout of the letter. Once again we need to look the modules on the left and under ‘Design Inputs’ select 'Layout' and drag it onto the workflow.
