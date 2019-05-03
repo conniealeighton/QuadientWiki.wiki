@@ -262,7 +262,7 @@ State Zip
 
 Now if you press F6, this will show a proof of all the letters we have. You can use the arrow buttons to go through the different pages. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png" width="60%" >
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ToolbarPageChange.png">
 
 But this still isn’t quite right. All the variables should be Arial Bold 10, and the plain text should be Arial 10 regular. Change the font as I have in the image below: 
 
