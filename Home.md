@@ -13,7 +13,8 @@ This page will explore different ways of following a specification to build a pr
 9. [Further Styling](https://github.com/conniealeighton/QuadientWiki/wiki#further-styling)
 10. [Further Pages](https://github.com/conniealeighton/QuadientWiki/wiki#further-pages)
 11. [Data Transformer](https://github.com/conniealeighton/QuadientWiki/wiki#data-transformer)
-12. 
+12. [Page Logic](https://github.com/conniealeighton/QuadientWiki/wiki#page-logic)
+13. 
 
 ## Introduction
 
@@ -688,7 +689,7 @@ Try to do the remaining 3 pages yourself. If not don't worry, the answers are be
 
 Great! You can press F6 and proof your letter. You now how a working letter! 
 
-### Tiding up
+## Tiding up
 
 Last step, lets look at ways to neaten up our letter and make sure all the pages look the same. 
 
