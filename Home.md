@@ -6,6 +6,7 @@ This page will explore different ways of following a specification to build a pr
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
 3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
 4. [Flow Areas](https://github.com/conniealeighton/QuadientWiki/wiki#flow-areas)
+5. [Styling](https://github.com/conniealeighton/QuadientWiki/wiki#styling)
 
 ## Introduction
 
@@ -224,7 +225,7 @@ The second option is more time consuming, but is recommended as better practice.
 
 You must also try and space the text as shown in the BillingInformation PDF, one way to do this is using the tab button.
 
-### Variables
+## Variables
 
 Remember the data we organised earlier? Let’s use that data to print recipient’s addresses. This will vary from letter so we cannot individually type in the addresses, so let’s get the data. 
 
