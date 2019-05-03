@@ -1,7 +1,7 @@
 This page will explore different ways of following a specification to build a product, it will look at tips and tricks for using Quadient Inspire and complete one of the Assessments Quadient assigns in their ‘Inspire Designer Basic’ qualification.
 
 ## Chapters
-ntr
+
 1. [Introduction](https://github.com/conniealeighton/QuadientWiki/wiki#ioduction)
 2. [Handling Fixed Length Data](https://github.com/conniealeighton/QuadientWiki/wiki#reading-the-data)
 3. [Layout](https://github.com/conniealeighton/QuadientWiki/wiki#layout)
@@ -355,7 +355,7 @@ Looking at all the flow areas in Pages -> Page 1 the flow areas look disorganise
 
 **Note: Remember to highlight an object and press F2 to rename it**
 
-### Overflow
+## Overflow
 
 Great! But try pressing F6 to proof the document…
 The problem is if there are too many call records to fit they cut off, we need to create a second page for the overflow. 
