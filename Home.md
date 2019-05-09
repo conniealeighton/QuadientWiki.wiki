@@ -229,7 +229,7 @@ Let’s create two new flow areas for the address. One will be given the left al
 
 You can now paste the Clients address into the correct flow area depending on the alignment. 
 
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CompanyAddressFlows.png" width="60%">
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CompanyAddressFlows.PNG" width="60%">
 
 There are two different ways you can edit the font (it should be Arial Bold 10):
 
