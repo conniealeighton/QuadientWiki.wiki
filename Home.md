@@ -444,7 +444,7 @@ Click you new paragraph style and in the Layout Properties in the 'General' tab 
 
 Now Highlight your text and on the drop-down in the toolbar select your new paragraph style.
 
-Now you know how to create paragraph styles to align text, create two paragraph style for your client's address we created earlier to left align "E Company 1500 Sliver Valley" and right align "Los Angeles Av. CA 41741".
+Now you know how to create paragraph styles to align text, create two paragraph styles for the client's address we created earlier. Left align "E Company 1500 Sliver Valley" and right align "Los Angeles Av. CA 41741".
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
 
