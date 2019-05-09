@@ -408,35 +408,6 @@ This tool allows you continue an area flow. Select this tool and click the table
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/OverFlow.png">
 
-On the third row of the table ‘Continues on Next Page’ appears on every page even when there’s no overflow. And the ‘Calls Total’ appears on every page when we only want it to appear on the final page.
-
-Beginning with 'Continues on the Next Page'. Expand the multiple rows RowSet, for both footers these are the same so it doesn't matter which you select. You should see two single rows inside of it. When you select either of the rows -if you turned the highlight feature described earlier on - you should see the corresponding row highlight. 
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows1.png">
-
-**You can see the RowSet which is selected in the Layout Tree will correspond to a row in the table**
-
-
-
-Select the third row with 'Continues on the Next Page'. When you click this row you should see 'Single row' in the Layout Properties, click this drop-down and select 'Select by condition', this means we can choose a condition for the row to display. We want 'Continues on the Next Page' to display when the data will overflow onto the next page. In order to do this click the 'Creates a new Item' button and select 'Select by condition'.
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/ConditionSelect.png">
-
-This means that there are two rows inside the third row of the table that we can select conditions for. For the new RowSet we created under the 'RowSet ' drop-down select the same RowSet that the default uses, then under its 'Variable' drop-down select 'Overflow'.
-
-The 'Default' will be the row that automatically displays if no other conditions are met. The default should be 'empty' which can be selected from the drop-down. This means that the default will be that ‘Continues on the Next Page’ will not display as it is empty. 
-
-<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SelectByCondition.png">
-
-Let's discuss what we've just done. 
-
-1) We can see there is already a default RowSet and we have created a new RowSet to be our conditional.
-2) The default RowSet is 6 1. The default RowSet will be the RowSet we've already edited i.e. the RowSet that reads 'Continues on the Next Page'. We want the 'Continues on the Next Page' to only read on the conditional not the default, so we give the conditional this RowSet of    6 1.
-3) We want our conditional RowSet to have the condition of 'overflow', meaning if the page overflows this condition will be true, so the row will display. 
-4) The default is set to empty. If the condition of overflow is not met the row will be empty.
-
-If you click F6 you will see the 'Continues on the Next Page' only displays when there is an overflow.
-
 Now we want the final row to only display on the last page. Click through the different RowSets and make sure you know which RowSet corresponds to the fourth row and which corresponds to the third row. 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CorrespondingRows2.png">
