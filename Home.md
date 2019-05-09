@@ -205,7 +205,7 @@ Now let’s add the logo you will see in the top left of the first page of the c
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Logo.png" width="60%">
 
-### Sender’s Address
+### Recipient's Address
 
 You will see from the BillingInformation PDF the sender’s address is:
 
