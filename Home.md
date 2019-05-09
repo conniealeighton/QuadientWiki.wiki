@@ -225,9 +225,13 @@ CA 41741"
 
 is right aligned.
 
-Let’s create two new flow areas for the address one will be given the left aligned style and the second will be given the right aligned style. You can refer to the PDF as to the position of the address.
+Let’s create two new flow areas for the address. One will be given the left aligned style and the second will be given the right aligned style. You can refer to the PDF as to the position of the address.
 
-You can now paste the Clients address into this flow areas. There are two different ways you can edit the font (it should be Arial Bold 10):
+You can now paste the Clients address into the correct flow area depending on the alignment. 
+
+<img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CompanyAddressFlows.png" width="60%">
+
+There are two different ways you can edit the font (it should be Arial Bold 10):
 
 1. You can edit the font using the toolbar in the top left of the page by highlighting the text and choosing the correct font style from the drop-downs. 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
