@@ -192,7 +192,7 @@ Your flow area should now look like this:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SharpCorners.png" width="60%" height="60%">
 
-However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our AddressBorder. In the AdressBorder Layout Properties select the ‘Lines/Corners’ tab and under the ‘Corner’ drop-down select round. You can see this will round the corners of the flow area, but they look too round! Reduce the ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your flow area should now look like this:
+However the corners are far too sharp, if you look at the BillingInformation PDF you will note the address bar has very soft corners. We can edit this property in our AddressBorder. In the AdressBorder Layout Properties select the ‘Lines/Corners’ tab and under the ‘Corner’ drop-down select round and under 'Line fill style' select 'Blank' as there is no line border round the object. You can see this will round the corners of the flow area, but they look too round! Reduce the ‘Radius X’ and ‘Radius Y’ value from 5 to 2. Your flow area should now look like this:
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/SoftCorners.png" width="60%" height="60%">
 
@@ -212,9 +212,22 @@ You will see from the BillingInformation PDF the sender’s address is:
 E Company Los Angeles 
 1500 Sliver Valley Av. CA 41741
 
-Let’s create a new flow area, this flow area will contain the sender’s address. You can refer to the PDF as to the position of the address.
+You can see on the PDF head that 
+"E Company
 
-You can now paste the Clients address into this flow area. There are two different ways you can edit the font (it should be Arial Bold 10):
+1500 Sliver Valley Av."
+
+is left aligned and 
+
+" Los Angeles
+
+CA 41741"
+
+is right aligned.
+
+Let’s create two new flow areas for the address one will be given the left aligned style and the second will be given the right aligned style. You can refer to the PDF as to the position of the address.
+
+You can now paste the Clients address into this flow areas. There are two different ways you can edit the font (it should be Arial Bold 10):
 
 1. You can edit the font using the toolbar in the top left of the page by highlighting the text and choosing the correct font style from the drop-downs. 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/Toolbar.png" width="60%">
