@@ -473,6 +473,8 @@ Click you new paragraph style and in the Layout Properties in the 'General' tab 
 
 Now Highlight your text and on the drop-down in the toolbar select your new paragraph style.
 
+Now you know how to create paragraph styles to align text, create two paragraph style for your client's address we created earlier to left align "E Company 1500 Sliver Valley" and right align "Los Angeles Av. CA 41741".
+
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
 
 If you find you text is squashed in a cell, double click the cell and press ctrl you will find a tool will appear if you click the edge of the cell that will allow you to change the size of the cell.
