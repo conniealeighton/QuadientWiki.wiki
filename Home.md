@@ -248,7 +248,7 @@ Highlight the text you want to change and use the drop-down on the top of the pa
 
 The second option is more time consuming, but is recommended as better practice. 
 
-You must also try and space the text as shown in the BillingInformation PDF, one way to do this is using the tab button.
+We will look at paragraph styles to change the alignment of the flow areas in a later chapter. 
 
 ### Variables
 
