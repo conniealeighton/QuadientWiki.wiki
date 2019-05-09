@@ -448,7 +448,7 @@ Now you know how to create paragraph styles to align text, create two paragraph 
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CentreAlign4.png">
 
-If you find you text is squashed in a cell, double click the cell and press ctrl you will find a tool will appear if you click the edge of the cell that will allow you to change the size of the cell.
+If you find you text is squashed in a cell, double click the cell and press ctrl, you will find a tool will appear if you click the edge of the cell that will allow you to change the size of the cell.
 
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize.png">
 <img src="https://github.com/conniealeighton/QuadientWiki/blob/master/Images/CellSize2.png">
